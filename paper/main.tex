@@ -1,0 +1,56 @@
+\documentclass{iucrjournals}
+\newif\ifinternal \internalfalse
+\input{preamble}
+\input{notation}
+
+\title{Positional ambiguity of LEED patterns from rotational domains of commensurate superstructures}
+
+\author[a]{D{\'a}niel Er\H{o}s\IUCrOrcidlink{0009-0007-2629-7120}\IUCrCemaillink{bhd168@alumni.ku.dk}}
+\affil[a]{Independent researcher, Copenhagen, Denmark}
+\hypersetup{pdftitle={Positional ambiguity of LEED patterns from rotational domains of commensurate superstructures},
+  pdfauthor={D\'aniel Er\H{o}s}}
+
+\begin{document}
+\nolinenumbers %
+\maketitle
+
+\begin{synopsis}
+Pairs of commensurate superlattices whose multi-domain LEED spot positions coincide exactly are
+classified. They exist only for point groups with a threefold rotation. Every such pair consists of a
+domain of a doubled lattice $2L$ and a domain of a sublattice of index two in $L$, with $L$ invariant under the rotation. That there
+are no other pairs is machine-checked in Lean~4.
+\end{synopsis}
+
+\input{sections/00-abstract}
+
+\keywords{low-energy electron diffraction; surface superstructures; rotational domains;
+sublattices; diffraction ambiguity; formal verification}
+
+\input{sections/01-introduction}
+\input{sections/02-setting}
+\input{sections/03-known}
+\input{sections/04-reduction}
+\input{sections/05-mimic}
+\input{sections/06-computations}
+\input{sections/07-formal}
+\input{sections/09-discussion}
+\input{sections/10-methods-ai}
+\appendix
+\input{sections/A-reproducibility}
+\input{sections/B-lean}
+
+\begin{acknowledgements}
+Large language models were used throughout this work, as described in Section~\ref{sec:ai}.
+\end{acknowledgements}
+
+\begin{funding}
+This research received no external funding.
+\end{funding}
+
+\ConflictsOfInterest{The author declares no conflicts of interest.}
+
+\DataAvailability{The code for all enumerations and figures, the Lean sources and the generated
+tables are available at \url{https://github.com/DanE4/leed-positional-ambiguity}.}
+
+\bibliography{refs}
+\end{document}

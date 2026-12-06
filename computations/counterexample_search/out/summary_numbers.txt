@@ -1,0 +1,92 @@
+== t1 exhaustive ==
+t1_exhaustive_N600.tsv
+   hex_sub0 index<=600 lattices=296729 orbits=296729 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   hex_sub1 index<=600 lattices=296729 orbits=150233 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   hex_sub2 index<=600 lattices=296729 orbits=296729 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   hex_sub3 index<=600 lattices=296729 orbits=150233 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   hex_sub5 index<=600 lattices=296729 orbits=150233 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   p3 index<=600 lattices=296729 orbits=99151 classes_with_>1_orbit=91 orbit_count_histogram={2: 91} found==predicted:True
+   p31m index<=600 lattices=296729 orbits=51444 classes_with_>1_orbit=55 orbit_count_histogram={2: 55} found==predicted:True
+   p3m1 index<=600 lattices=296729 orbits=51444 classes_with_>1_orbit=55 orbit_count_histogram={2: 55} found==predicted:True
+   p6 index<=600 lattices=296729 orbits=99151 classes_with_>1_orbit=91 orbit_count_histogram={2: 91} found==predicted:True
+   p6mm index<=600 lattices=296729 orbits=51444 classes_with_>1_orbit=55 orbit_count_histogram={2: 55} found==predicted:True
+   sq_sub0 index<=600 lattices=296729 orbits=296729 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   sq_sub1 index<=600 lattices=296729 orbits=296729 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   sq_sub2 index<=600 lattices=296729 orbits=151220 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   sq_sub3 index<=600 lattices=296729 orbits=150233 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   sq_sub4 index<=600 lattices=296729 orbits=151220 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   sq_sub5 index<=600 lattices=296729 orbits=150233 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   sq_sub6 index<=600 lattices=296729 orbits=148600 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+   sq_sub7 index<=600 lattices=296729 orbits=76662 classes_with_>1_orbit=0 orbit_count_histogram={} found==predicted:True
+== t134 ideals ==
+t134_ideals_NL1000.tsv #SUMMARY	index(L)<=1000	L_tested_per_group={'p3': 607, 'p31m': 607, 'p3m1': 607, 'p6': 607, 'p6mm': 607}	orbit_count_histogram_of_class_of_2L={2: 3035}	violations=0
+   ('p3', 'achiral', 'doms(2L)=1', "doms(S'_i)=[3, 3, 3]", '2') 607
+   ('p31m', 'achiral', 'doms(2L)=1', "doms(S'_i)=[3, 3, 3]", '2') 49
+   ('p31m', 'chiral', 'doms(2L)=2', "doms(S'_i)=[6, 6, 6]", '2') 558
+   ('p3m1', 'achiral', 'doms(2L)=1', "doms(S'_i)=[3, 3, 3]", '2') 49
+   ('p3m1', 'chiral', 'doms(2L)=2', "doms(S'_i)=[6, 6, 6]", '2') 558
+   ('p6', 'achiral', 'doms(2L)=1', "doms(S'_i)=[3, 3, 3]", '2') 607
+   ('p6mm', 'achiral', 'doms(2L)=1', "doms(S'_i)=[3, 3, 3]", '2') 49
+   ('p6mm', 'chiral', 'doms(2L)=2', "doms(S'_i)=[6, 6, 6]", '2') 558
+== t3 twoadic ==
+t3_twoadic_K12.tsv
+   p3 {'orbits': 39605, 'with_partner': 96, 'pred': 96, 'viol': 0}
+   p31m {'orbits': 20458, 'with_partner': 66, 'pred': 66, 'viol': 0}
+   p3m1 {'orbits': 20458, 'with_partner': 66, 'pred': 66, 'viol': 0}
+   p6 {'orbits': 39605, 'with_partner': 96, 'pred': 96, 'viol': 0}
+   p6mm {'orbits': 20458, 'with_partner': 66, 'pred': 66, 'viol': 0}
+   max 2-exponent per odd m: [(1, 12), (3, 10), (5, 9), (7, 9), (9, 8), (13, 8), (21, 7), (49, 6)]
+== t25 random ==
+group: samples, violations, with_partner, noncyclic, in_predicted_family, max_index, #index>200, #index>1000, max_exponent, max_candidates_tested
+   hex_sub0 (2000, 0, 0, 1359, 0, 10000, 1822, 1574, 9992, 73824)
+   hex_sub1 (2000, 0, 0, 1342, 0, 10000, 1816, 1540, 9992, 85156)
+   hex_sub2 (2000, 0, 0, 1366, 0, 10000, 1829, 1549, 9973, 62720)
+   hex_sub3 (2000, 0, 0, 1373, 0, 10000, 1823, 1546, 9950, 88152)
+   hex_sub5 (2000, 0, 0, 1403, 0, 10000, 1818, 1575, 9978, 118462)
+   p3 (4000, 0, 1447, 2709, 1447, 10000, 3681, 3140, 9942, 89656)
+   p31m (4000, 0, 1424, 2745, 1424, 10000, 3648, 3106, 9996, 187044)
+   p3m1 (4000, 0, 1460, 2724, 1460, 10000, 3672, 3090, 9993, 154272)
+   p6 (4000, 0, 1431, 2693, 1431, 10000, 3643, 3090, 9977, 153637)
+   p6mm (4000, 0, 1452, 2743, 1452, 10000, 3673, 3136, 9923, 107472)
+   sq_sub0 (2000, 0, 0, 1345, 0, 10000, 1829, 1518, 9874, 82857)
+   sq_sub1 (2000, 0, 0, 1357, 0, 10000, 1840, 1560, 9657, 62654)
+   sq_sub2 (2000, 0, 0, 1360, 0, 10000, 1821, 1566, 9941, 66432)
+   sq_sub3 (2000, 0, 0, 1354, 0, 10000, 1837, 1558, 9750, 73073)
+   sq_sub4 (2000, 0, 0, 1397, 0, 10000, 1817, 1544, 9995, 89594)
+   sq_sub5 (2000, 0, 0, 1375, 0, 10000, 1827, 1546, 9895, 60807)
+   sq_sub6 (2000, 0, 0, 1360, 0, 10000, 1844, 1579, 9981, 131268)
+   sq_sub7 (2000, 0, 0, 1381, 0, 10000, 1831, 1572, 9979, 125461)
+   total samples: 46000 violations: 0
+   index distribution (lo, hi, count): [(1, 9, 192), (10, 99, 1789), (100, 199, 1917), (200, 299, 1911), (300, 999, 4383), (1000, 2999, 8210), (3000, 10000, 27598)]
+== probes ==
+p1_domain_vs_equivalence_group_N200.tsv
+   domains_from=p3	equivalence_under=p31m	index<=200	overlay_classes=11065	classes_with_>1_Gd-orbit=31	classes_with_>1_Ge-orbit=31	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=5033	Ge-orbits=6063	examples=['{(1,0,2)N=2,(2,0,2)N=4}', '{(3,1,2)N=6,(6,4,2)N=12}', '{(2,0,4)N=8,(4,0,4)N=16}']
+   domains_from=p3	equivalence_under=p3m1	index<=200	overlay_classes=11065	classes_with_>1_Gd-orbit=31	classes_with_>1_Ge-orbit=31	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=5033	Ge-orbits=6063	examples=['{(1,0,2)N=2,(2,0,2)N=4}', '{(3,1,2)N=6,(6,4,2)N=12}', '{(2,0,4)N=8,(4,0,4)N=16}']
+   domains_from=p3	equivalence_under=p6	index<=200	overlay_classes=11065	classes_with_>1_Gd-orbit=31	classes_with_>1_Ge-orbit=31	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=0	Ge-orbits=11096	examples=['{(1,0,2)N=2,(2,0,2)N=4}', '{(3,1,2)N=6,(6,4,2)N=12}', '{(2,0,4)N=8,(4,0,4)N=16}']
+   domains_from=p3	equivalence_under=p6mm	index<=200	overlay_classes=11065	classes_with_>1_Gd-orbit=31	classes_with_>1_Ge-orbit=31	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=5033	Ge-orbits=6063	examples=['{(1,0,2)N=2,(2,0,2)N=4}', '{(3,1,2)N=6,(6,4,2)N=12}', '{(2,0,4)N=8,(4,0,4)N=16}']
+   domains_from=p31m	equivalence_under=p6mm	index<=200	overlay_classes=6042	classes_with_>1_Gd-orbit=21	classes_with_>1_Ge-orbit=21	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=0	Ge-orbits=6063	examples=['{(1,0,2)N=2,(2,0,2)N=4}', '{(3,1,2)N=6,(6,4,2)N=12}', '{(2,0,4)N=8,(4,0,4)N=16}']
+   domains_from=p3m1	equivalence_under=p6mm	index<=200	overlay_classes=6042	classes_with_>1_Gd-orbit=21	classes_with_>1_Ge-orbit=21	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=0	Ge-orbits=6063	examples=['{(1,0,2)N=2,(2,0,2)N=4}', '{(3,1,2)N=6,(6,4,2)N=12}', '{(2,0,4)N=8,(4,0,4)N=16}']
+   domains_from=p6	equivalence_under=p6mm	index<=200	overlay_classes=11065	classes_with_>1_Gd-orbit=31	classes_with_>1_Ge-orbit=31	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=5033	Ge-orbits=6063	examples=['{(1,0,2)N=2,(2,0,2)N=4}', '{(3,1,2)N=6,(6,4,2)N=12}', '{(2,0,4)N=8,(4,0,4)N=16}']
+   domains_from=sq_sub4	equivalence_under=sq_sub7	index<=200	overlay_classes=17312	classes_with_>1_Gd-orbit=0	classes_with_>1_Ge-orbit=0	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=8359	Ge-orbits=8953	examples=[]
+   domains_from=sq_sub5	equivalence_under=sq_sub7	index<=200	overlay_classes=17037	classes_with_>1_Gd-orbit=0	classes_with_>1_Ge-orbit=0	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=8084	Ge-orbits=8953	examples=[]
+   domains_from=sq_sub6	equivalence_under=sq_sub7	index<=200	overlay_classes=16601	classes_with_>1_Gd-orbit=0	classes_with_>1_Ge-orbit=0	classes_whose_Gd-orbits_are_all_Ge-equivalent=0	Ge-orbits_whose_Gd-components_have_different_overlays=7648	Ge-orbits=8953	examples=[]
+p2_domain_subsets_N40_hex_sub0_hex_sub1_hex_sub2_hex_sub3_hex_sub5_sq_sub0_sq_sub1_sq_sub2_sq_sub3_sq_sub4_sq_sub5_sq_sub6_sq_sub7.tsv
+   hex_sub0	index<=40	orbits=1342	distinct_subset_patterns=1342	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   hex_sub1	index<=40	orbits=744	distinct_subset_patterns=1940	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   hex_sub2	index<=40	orbits=1342	distinct_subset_patterns=1342	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   hex_sub3	index<=40	orbits=744	distinct_subset_patterns=1940	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   hex_sub5	index<=40	orbits=744	distinct_subset_patterns=1940	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   sq_sub0	index<=40	orbits=1342	distinct_subset_patterns=1342	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   sq_sub1	index<=40	orbits=1342	distinct_subset_patterns=1342	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   sq_sub2	index<=40	orbits=783	distinct_subset_patterns=1901	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   sq_sub3	index<=40	orbits=744	distinct_subset_patterns=1940	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   sq_sub4	index<=40	orbits=783	distinct_subset_patterns=1901	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   sq_sub5	index<=40	orbits=744	distinct_subset_patterns=1940	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   sq_sub6	index<=40	orbits=687	distinct_subset_patterns=1997	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   sq_sub7	index<=40	orbits=436	distinct_subset_patterns=4168	patterns_realised_by_>=2_orbits=0	orbit_pairs_that_are_TheoremA_pairs=0	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+p2_domain_subsets_N40_p3_p6_p3m1_p31m_p6mm.tsv
+   p3	index<=40	orbits=464	distinct_subset_patterns=3092	patterns_realised_by_>=2_orbits=6	orbit_pairs_that_are_TheoremA_pairs=6	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   p6	index<=40	orbits=464	distinct_subset_patterns=3092	patterns_realised_by_>=2_orbits=6	orbit_pairs_that_are_TheoremA_pairs=6	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=0,not=0	examples_proper_TheoremA_pairs=[]	examples_not_TheoremA=[]
+   p3m1	index<=40	orbits=305	distinct_subset_patterns=10498	patterns_realised_by_>=2_orbits=7	orbit_pairs_that_are_TheoremA_pairs=7	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=2,not=0	examples_proper_TheoremA_pairs=['(7,3,2)N=14[(3, 6)] ~ (14,6,2)N=28[(1, 2)]', '(7,3,2)N=14[(3, 6)] ~ (14,6,2)N=28[(1, 2)]']	examples_not_TheoremA=[]
+   p31m	index<=40	orbits=305	distinct_subset_patterns=10498	patterns_realised_by_>=2_orbits=7	orbit_pairs_that_are_TheoremA_pairs=7	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=2,not=0	examples_proper_TheoremA_pairs=['(7,3,2)N=14[(3, 6)] ~ (14,6,2)N=28[(1, 2)]', '(7,3,2)N=14[(3, 6)] ~ (14,6,2)N=28[(1, 2)]']	examples_not_TheoremA=[]
+   p6mm	index<=40	orbits=305	distinct_subset_patterns=10498	patterns_realised_by_>=2_orbits=7	orbit_pairs_that_are_TheoremA_pairs=7	orbit_pairs_NOT_TheoremA_pairs=0	pairs_with_a_proper_subset_side:TheoremA=2,not=0	examples_proper_TheoremA_pairs=['(7,3,2)N=14[(3, 6)] ~ (14,6,2)N=28[(1, 2)]', '(7,3,2)N=14[(3, 6)] ~ (14,6,2)N=28[(1, 2)]']	examples_not_TheoremA=[]

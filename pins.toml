@@ -1,0 +1,205 @@
+# Pinned Lean statements, one entry per result of the paper.
+#
+# `lean` pins the exact text of each declaration: comments stripped, whitespace collapsed, and any
+# `variable` binders in force included. `tools/check_pins.py` checks that every pinned text matches
+# the Lean sources, that every declaration in lean/SurfaceLattice is pinned here, and that the sources
+# contain no `sorry`, `admit`, `axiom` or `native_decide`. A change to a pin is a change to the theorem.
+#
+# `scope` states what each result establishes and what it does not. Words: PROVEN (Lean, for the pinned
+# statement only), SUPPORTED (exact computation, on the stated range), ASSUMPTION (physical, not tested).
+
+
+[[claim]]
+id = "p1-h0-aperture-reduction"
+statement = "Λ-periodic sets agree inside a closed ball of radius R ≥ ρ (ρ a covering radius of Λ) iff they are equal; the square lattice of spacing b has covering radius ≤ b/√2 and the hexagonal lattice ≤ b/√3."
+equation = "R ≥ ρ ⇒ (P ∩ B̄(0,R) = Q ∩ B̄(0,R) ⇔ P = Q);  ρ_sq ≤ b/√2,  ρ_hex ≤ b/√3"
+lean_module = "SurfaceLattice.Identifiability"
+[claim.lean]
+"SurfaceLattice.visible_eq_iff_eq" = "theorem visible_eq_iff_eq {E : Type*} [SeminormedAddCommGroup E] (Λ : AddSubgroup E) {ρ R : ℝ} (hcov : ∀ x : E, ∃ l ∈ Λ, ‖x - l‖ ≤ ρ) (hR : ρ ≤ R) {P Q : Set E} (hP : ∀ x ∈ P, ∀ l ∈ Λ, x + l ∈ P) (hQ : ∀ x ∈ Q, ∀ l ∈ Λ, x + l ∈ Q) : P ∩ Metric.closedBall 0 R = Q ∩ Metric.closedBall 0 R ↔ P = Q"
+"SurfaceLattice.square_covering" = "theorem square_covering {b : ℝ} (hb : 0 < b) (x : EuclideanSpace ℝ (Fin 2)) : ∃ m n : ℤ, ‖x - !₂[m * b, n * b]‖ ≤ b / Real.sqrt 2"
+"SurfaceLattice.hex_covering" = "theorem hex_covering {b : ℝ} (hb : 0 < b) (x : EuclideanSpace ℝ (Fin 2)) : ∃ m n : ℤ, ‖x - !₂[(m + n / 2) * b, n * (Real.sqrt 3 / 2) * b]‖ ≤ b / Real.sqrt 3"
+[claim.scope]
+formal = "PROVEN for any seminormed additive group and any additive subgroup Λ (reduction), and for the square/hexagonal lattices in a fixed frame with b₁ along x (radii, upper bounds only; sharpness not stated)."
+numerical = "N/A."
+physical = "ASSUMPTION: an exact (ε = 0) LEED pattern is a union of cosets of the substrate reciprocal lattice, and the aperture is a ball in reciprocal space."
+literature = "N/A: elementary."
+
+[[claim]]
+id = "p1-h1-cyclic-covering"
+statement = "A cyclic subgroup that equals a union of subgroups is one of them; and a non-cyclic group is the union of its proper subgroups."
+equation = "⋃ H∈S H = C cyclic ⇒ C ∈ S;  ¬cyclic A ⇒ ⋃ {H ≠ ⊤} H = A"
+lean_module = "SurfaceLattice.Identifiability"
+[claim.lean]
+"SurfaceLattice.mem_of_iUnion_eq_cyclic" = "theorem mem_of_iUnion_eq_cyclic {A : Type*} [AddGroup A] (C : AddSubgroup A) [IsAddCyclic C] (S : Set (AddSubgroup A)) (hS : ⋃ H ∈ S, (H : Set A) = C) : ∃ H ∈ S, H = C"
+"SurfaceLattice.iUnion_proper_of_not_cyclic" = "theorem iUnion_proper_of_not_cyclic {A : Type*} [AddGroup A] (h : ¬ IsAddCyclic A) : ⋃ H ∈ {H : AddSubgroup A | H ≠ ⊤}, (H : Set A) = Set.univ"
+[claim.scope]
+formal = "PROVEN for any additive group and any family of subgroups; no finiteness is needed for the converse either."
+numerical = "N/A."
+physical = "N/A: the diffraction reading (a cyclic coset pattern cannot be imitated) is the claim p1-h1-leed-form."
+literature = "Cohn 1994, Math. Scand. 75, p. 44 (doi:10.7146/math.scand.a-12501) states the finite iff."
+
+[[claim]]
+id = "p1-h2-sufficiency"
+statement = "Sufficiency of the mimic theorem: if G contains ρ of order 3 and L is ρ-invariant, a G-domain of the doubled cell 2L and a G-domain of an index-2 sublattice of L have the same overlay and are not G-equivalent (the ⇐ direction of `mimic_iff`)."
+equation = "ρ ∈ G, ρ³ = 1, ρL = L, S ~ 2L, S' ~ S₀ ⊂ L index 2  ⇒  Ov_G(S) = Ov_G(S') ∧ S' ∉ G·S"
+lean_module = "SurfaceLattice.Mimic"
+[claim.lean]
+"SurfaceLattice.Sublattice" = "abbrev Sublattice := AddSubgroup (Fin 2 → ℤ)"
+"SurfaceLattice.spots" = "def spots (S : Sublattice) : Set (Fin 2 → ℚ) := {k | ∀ s ∈ S, ∃ n : ℤ, k ⬝ᵥ (fun i => (s i : ℚ)) = n}"
+"SurfaceLattice.domain" = "def domain (g : GL (Fin 2) ℤ) (S : Sublattice) : Sublattice := S.map (Matrix.mulVecLin (g : Matrix (Fin 2) (Fin 2) ℤ)).toAddMonoidHom"
+"SurfaceLattice.overlay" = "def overlay (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set (Fin 2 → ℚ) := ⋃ g ∈ G, spots (domain g S)"
+"SurfaceLattice.doubled" = "def doubled (L : Sublattice) : Sublattice := L.map (nsmulAddMonoidHom 2)"
+"SurfaceLattice.IsMimicPair" = "def IsMimicPair (G : Subgroup (GL (Fin 2) ℤ)) (L S S' : Sublattice) : Prop := (∃ g ∈ G, S = domain g (doubled L)) ∧ ∃ g ∈ G, ∃ S₀ : Sublattice, S₀ ≤ L ∧ S₀.relIndex L = 2 ∧ S' = domain g S₀"
+"SurfaceLattice.mimic_of_pair" = "theorem mimic_of_pair (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (S S' : Sublattice) (h : ∃ ρ ∈ G, orderOf ρ = 3 ∧ ∃ L : Sublattice, domain ρ L = L ∧ (IsMimicPair G L S S' ∨ IsMimicPair G L S' S)) : overlay G S = overlay G S' ∧ ¬ ∃ g ∈ G, domain g S = S'"
+[claim.scope]
+formal = "PROVEN for every finite subgroup G of GL(2,ℤ) and every such pair, with the definitions pinned here. The ⇒ direction is the claim p1-h2-mimic-iff; index formulas and domain counts are p1-h2-index-formula, p1-h2-pair-index, p1-h2-domain-counts."
+numerical = "SUPPORTED: exact enumerations (computations/tool_crosscheck, derivation_a_checks, derivation_b_checks) find these pairs and no others to index 200."
+physical = "ASSUMPTION: positions only (no intensities); all G-domains present; the same G generates the domains and decides equivalence; integer superstructure matrices."
+literature = "Sobrero (doi:10.7907/9b54-km20) proves this direction for C6-invariant lattices."
+
+[[claim]]
+id = "p1-h2-no-mimic-without-c3"
+statement = "If two finite-index superlattices have the same overlay and are not G-equivalent, then G contains an element of order 3. So no mimic exists for any point group without a 3-fold rotation (square, rectangular, centred-rectangular, oblique; hexagonal 1, 2, m, 2mm), at any index."
+equation = "Ov_G(S) = Ov_G(S') ∧ S' ∉ G·S  ⇒  ∃ ρ ∈ G, ρ has order 3"
+lean_module = "SurfaceLattice.Mimic"
+[claim.lean]
+"SurfaceLattice.Sublattice" = "abbrev Sublattice := AddSubgroup (Fin 2 → ℤ)"
+"SurfaceLattice.spots" = "def spots (S : Sublattice) : Set (Fin 2 → ℚ) := {k | ∀ s ∈ S, ∃ n : ℤ, k ⬝ᵥ (fun i => (s i : ℚ)) = n}"
+"SurfaceLattice.domain" = "def domain (g : GL (Fin 2) ℤ) (S : Sublattice) : Sublattice := S.map (Matrix.mulVecLin (g : Matrix (Fin 2) (Fin 2) ℤ)).toAddMonoidHom"
+"SurfaceLattice.overlay" = "def overlay (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set (Fin 2 → ℚ) := ⋃ g ∈ G, spots (domain g S)"
+"SurfaceLattice.order_three_of_mimic" = "theorem order_three_of_mimic (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (S S' : Sublattice) (hS : S.FiniteIndex) (hS' : S'.FiniteIndex) (h : overlay G S = overlay G S' ∧ ¬∃ g ∈ G, domain g S = S') : ∃ ρ ∈ G, orderOf ρ = 3"
+[claim.scope]
+formal = "PROVEN for every finite subgroup G of GL(2,ℤ) and all finite-index sublattices of ℤ², every index (a consequence of `mimic_iff`, ⇒ direction). The form of every mimic pair is the claim p1-h2-mimic-iff."
+numerical = "SUPPORTED: no mimic for the 13 C3-free groups in the exhaustive enumeration to index 600 and 26,000 random samples to index 10⁴ (computations/counterexample_search)."
+physical = "ASSUMPTION: positions only (no intensities); all G-domains present; the same G generates the domains and decides equivalence; integer superstructure matrices."
+literature = "Sobrero (doi:10.7907/9b54-km20) proves this for symmetric S only and leaves the square low-symmetry case open."
+
+[[claim]]
+id = "p1-h2-mimic-iff"
+statement = "The mimic theorem: two finite-index superlattices have the same overlay without being G-equivalent if and only if G contains a 3-fold rotation ρ and, for some ρ-invariant sublattice L, one of them is a G-domain of the doubled cell 2L and the other a G-domain of an index-2 sublattice of L."
+equation = "Ov_G(S) = Ov_G(S') ∧ S' ∉ G·S  ⇔  ∃ ρ ∈ G of order 3, ∃ L = ρL: {S, S'} ~ {2L, S₀}, S₀ ⊂ L of index 2"
+lean_module = "SurfaceLattice.Mimic"
+[claim.lean]
+"SurfaceLattice.Sublattice" = "abbrev Sublattice := AddSubgroup (Fin 2 → ℤ)"
+"SurfaceLattice.spots" = "def spots (S : Sublattice) : Set (Fin 2 → ℚ) := {k | ∀ s ∈ S, ∃ n : ℤ, k ⬝ᵥ (fun i => (s i : ℚ)) = n}"
+"SurfaceLattice.domain" = "def domain (g : GL (Fin 2) ℤ) (S : Sublattice) : Sublattice := S.map (Matrix.mulVecLin (g : Matrix (Fin 2) (Fin 2) ℤ)).toAddMonoidHom"
+"SurfaceLattice.overlay" = "def overlay (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set (Fin 2 → ℚ) := ⋃ g ∈ G, spots (domain g S)"
+"SurfaceLattice.doubled" = "def doubled (L : Sublattice) : Sublattice := L.map (nsmulAddMonoidHom 2)"
+"SurfaceLattice.IsMimicPair" = "def IsMimicPair (G : Subgroup (GL (Fin 2) ℤ)) (L S S' : Sublattice) : Prop := (∃ g ∈ G, S = domain g (doubled L)) ∧ ∃ g ∈ G, ∃ S₀ : Sublattice, S₀ ≤ L ∧ S₀.relIndex L = 2 ∧ S' = domain g S₀"
+"SurfaceLattice.mimic_iff" = "theorem mimic_iff (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (S S' : Sublattice) (hS : S.FiniteIndex) (hS' : S'.FiniteIndex) : (overlay G S = overlay G S' ∧ ¬ ∃ g ∈ G, domain g S = S') ↔ ∃ ρ ∈ G, orderOf ρ = 3 ∧ ∃ L : Sublattice, domain ρ L = L ∧ (IsMimicPair G L S S' ∨ IsMimicPair G L S' S)"
+[claim.scope]
+formal = "PROVEN for every finite subgroup G of GL(2,ℤ) and all finite-index sublattices of ℤ², every index, with the definitions pinned here. The index formulas, the domain counts and the two-orbit statement are separate claims: p1-h2-index-formula, p1-h2-pair-index, p1-h2-domain-counts, p1-h2-overlay-class."
+numerical = "SUPPORTED: five independent computations find exactly these pairs (python-flint, GAP/Cryst, the derivation A and B checks, the counterexample search to index 600 and random to 10⁴); see computations/."
+physical = "ASSUMPTION: positions only (no intensities); all G-domains present; the same G generates the domains and decides equivalence; integer superstructure matrices; exact positions (ε = 0)."
+literature = "Sobrero (doi:10.7907/9b54-km20) proves the existence direction and the converse for symmetric structures only, leaving four cases open."
+
+[[claim]]
+id = "p1-h2-pair-index"
+statement = "Index part: if S is a G-domain of the doubled cell 2L and S' a G-domain of an index-2 sublattice of L, then [Λ:S] = 4[Λ:L] and [Λ:S'] = 2[Λ:L]. With `mimic_iff`: the two members of a mimic pair have cell areas in the ratio exactly 2."
+equation = "IsMimicPair G L S S'  ⇒  [ℤ²:S] = 4[ℤ²:L] ∧ [ℤ²:S'] = 2[ℤ²:L]"
+lean_module = "SurfaceLattice.Mimic"
+[claim.lean]
+"SurfaceLattice.Sublattice" = "abbrev Sublattice := AddSubgroup (Fin 2 → ℤ)"
+"SurfaceLattice.domain" = "def domain (g : GL (Fin 2) ℤ) (S : Sublattice) : Sublattice := S.map (Matrix.mulVecLin (g : Matrix (Fin 2) (Fin 2) ℤ)).toAddMonoidHom"
+"SurfaceLattice.doubled" = "def doubled (L : Sublattice) : Sublattice := L.map (nsmulAddMonoidHom 2)"
+"SurfaceLattice.IsMimicPair" = "def IsMimicPair (G : Subgroup (GL (Fin 2) ℤ)) (L S S' : Sublattice) : Prop := (∃ g ∈ G, S = domain g (doubled L)) ∧ ∃ g ∈ G, ∃ S₀ : Sublattice, S₀ ≤ L ∧ S₀.relIndex L = 2 ∧ S' = domain g S₀"
+"SurfaceLattice.mimicPair_index" = "theorem mimicPair_index (G : Subgroup (GL (Fin 2) ℤ)) (L S S' : Sublattice) (h : IsMimicPair G L S S') : S.index = 4 * L.index ∧ S'.index = 2 * L.index"
+[claim.scope]
+formal = "PROVEN for every subgroup G of GL(2,ℤ) and all subgroups L, S, S' of ℤ² (no finiteness needed; for L of infinite index both sides are 0). The value [Λ:L] = a² − ab + b² is the claim p1-h2-index-formula."
+numerical = "SUPPORTED: index ratio 2 in every mimic class found (computations/counterexample_search, to index 600)."
+physical = "ASSUMPTION: positions only (no intensities); all G-domains present; the same G generates the domains and decides equivalence; integer superstructure matrices; every point of the dual lattice observed (no extinctions)."
+literature = "N/A: elementary index arithmetic."
+
+[[claim]]
+id = "p1-h2-overlay-class"
+statement = "Class part: if two finite-index superlattices S, S' have the same overlay and are not G-equivalent, the finite-index superlattices with that overlay are exactly the G-domains of S and of S' (an overlay class that contains a mimic pair is exactly two G-orbits)."
+equation = "Ov_G(S) = Ov_G(S') ∧ S' ∉ G·S  ⇒  {T finite index : Ov_G(T) = Ov_G(S)} = G·S ∪ G·S'"
+lean_module = "SurfaceLattice.Mimic"
+[claim.lean]
+"SurfaceLattice.Sublattice" = "abbrev Sublattice := AddSubgroup (Fin 2 → ℤ)"
+"SurfaceLattice.spots" = "def spots (S : Sublattice) : Set (Fin 2 → ℚ) := {k | ∀ s ∈ S, ∃ n : ℤ, k ⬝ᵥ (fun i => (s i : ℚ)) = n}"
+"SurfaceLattice.domain" = "def domain (g : GL (Fin 2) ℤ) (S : Sublattice) : Sublattice := S.map (Matrix.mulVecLin (g : Matrix (Fin 2) (Fin 2) ℤ)).toAddMonoidHom"
+"SurfaceLattice.overlay" = "def overlay (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set (Fin 2 → ℚ) := ⋃ g ∈ G, spots (domain g S)"
+"SurfaceLattice.domains" = "def domains (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set Sublattice := {T | ∃ g ∈ G, T = domain g S}"
+"SurfaceLattice.overlay_class" = "theorem overlay_class (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (S S' : Sublattice) (hS : S.FiniteIndex) (hS' : S'.FiniteIndex) (h : overlay G S = overlay G S' ∧ ¬ ∃ g ∈ G, domain g S = S') : {T : Sublattice | T.FiniteIndex ∧ overlay G T = overlay G S} = domains G S ∪ domains G S'"
+[claim.scope]
+formal = "PROVEN for every finite subgroup G of GL(2,ℤ), every index, with the definitions pinned here (uses `mimic_iff` and `mimicPair_index`). Restricted to finite-index T. The sizes of the two orbits are the claim p1-h2-domain-counts, the index formula p1-h2-index-formula."
+numerical = "SUPPORTED: exactly two orbits in every class with more than one (computations/counterexample_search to index 600, computations/gap_kroute to index 200)."
+physical = "ASSUMPTION: positions only (no intensities); all G-domains present; the same G generates the domains and decides equivalence; integer superstructure matrices; every point of the dual lattice observed (no extinctions)."
+literature = "The two coincidence types are Sobrero's (thesis pp. 23-24), who shows exhaustiveness only when one side has at most two domains."
+
+[[claim]]
+id = "p1-h1-leed-form"
+statement = "The covering lemma in diffraction form, with the spot set defined in Lean: (a) if ℤ²/S is cyclic (finite index) and the spots of S are the union of the spots of a family of sublattices, S is one of the family; (b) if ℤ²/S is not cyclic, its spots are the union of the spots of the strictly larger sublattices; a cyclic G-invariant S has no other structure with the same overlay; a cyclic S invariant under the order-3 elements of a finite G is imitated only by its own G-domains."
+equation = "ℤ²/S cyclic, spots S = ⋃_{T∈𝒯} spots T ⇒ S ∈ 𝒯;  ℤ²/S not cyclic ⇒ spots S = ⋃_{T ⊋ S} spots T"
+lean_module = "SurfaceLattice.Mimic"
+[claim.lean]
+"SurfaceLattice.Sublattice" = "abbrev Sublattice := AddSubgroup (Fin 2 → ℤ)"
+"SurfaceLattice.spots" = "def spots (S : Sublattice) : Set (Fin 2 → ℚ) := {k | ∀ s ∈ S, ∃ n : ℤ, k ⬝ᵥ (fun i => (s i : ℚ)) = n}"
+"SurfaceLattice.domain" = "def domain (g : GL (Fin 2) ℤ) (S : Sublattice) : Sublattice := S.map (Matrix.mulVecLin (g : Matrix (Fin 2) (Fin 2) ℤ)).toAddMonoidHom"
+"SurfaceLattice.overlay" = "def overlay (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set (Fin 2 → ℚ) := ⋃ g ∈ G, spots (domain g S)"
+"SurfaceLattice.cyclic_not_imitated" = "theorem cyclic_not_imitated (S : Sublattice) (hS : S.FiniteIndex) (hc : IsAddCyclic ((Fin 2 → ℤ) ⧸ S)) (𝒯 : Set Sublattice) (h : spots S = ⋃ T ∈ 𝒯, spots T) : S ∈ 𝒯"
+"SurfaceLattice.noncyclic_imitated" = "theorem noncyclic_imitated (S : Sublattice) (hc : ¬ IsAddCyclic ((Fin 2 → ℤ) ⧸ S)) : spots S = ⋃ T ∈ {T : Sublattice | S < T}, spots T"
+"SurfaceLattice.cyclic_invariant_not_imitated" = "theorem cyclic_invariant_not_imitated (G : Subgroup (GL (Fin 2) ℤ)) (S S' : Sublattice) (hS : S.FiniteIndex) (hc : IsAddCyclic ((Fin 2 → ℤ) ⧸ S)) (hinv : ∀ g ∈ G, domain g S = S) (h : overlay G S' = overlay G S) : S' = S"
+"SurfaceLattice.cyclic_rot_invariant_not_imitated" = "theorem cyclic_rot_invariant_not_imitated (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (S S' : Sublattice) (hS : S.FiniteIndex) (hS' : S'.FiniteIndex) (hc : IsAddCyclic ((Fin 2 → ℤ) ⧸ S)) (hrot : ∀ g ∈ G, orderOf g = 3 → domain g S = S) (h : overlay G S' = overlay G S) : ∃ g ∈ G, domain g S' = S"
+[claim.scope]
+formal = "PROVEN with the definitions pinned here. `cyclic_not_imitated`: any family of subgroups of ℤ², S of finite index (needed). `noncyclic_imitated`: any subgroup S. `cyclic_invariant_not_imitated`: any subgroup G of GL(2,ℤ). `cyclic_rot_invariant_not_imitated`: finite G, uses `mimic_iff`. NOT covered: overlays of a cyclic S that is not invariant under the 3-fold rotations (these can be imitated: hexagonal (2×1) vs p(2×2))."
+numerical = "N/A."
+physical = "ASSUMPTION: positions only (no intensities); a single spot set is a single-domain pattern; for the overlay forms all G-domains present; integer superstructure matrices; every point of the dual lattice observed (no extinctions)."
+literature = "The abstract statement is Cohn 1994, Math. Scand. 75, p. 44 (doi:10.7146/math.scand.a-12501)."
+
+[[claim]]
+id = "p1-h2-index-formula"
+statement = "Index formula: a sublattice L invariant under an integer matrix ρ of order 3 is principal, L = (a + bρ)ℤ² for integers a, b, and its index is a² − ab + b² (the same set of values as a² + ab + b²). Consequently (`mimic_index`, with `mimic_iff`) the two members of a mimic pair have indices 4n and 2n with n = a² − ab + b²."
+equation = "ρ³ = 1, ρ ≠ 1, ρL = L  ⇒  ∃ a b ∈ ℤ: L = (a + bρ)ℤ² ∧ [ℤ²:L] = a² − ab + b²"
+lean_module = "SurfaceLattice.Mimic"
+[claim.lean]
+"SurfaceLattice.Sublattice" = "abbrev Sublattice := AddSubgroup (Fin 2 → ℤ)"
+"SurfaceLattice.domain" = "def domain (g : GL (Fin 2) ℤ) (S : Sublattice) : Sublattice := S.map (Matrix.mulVecLin (g : Matrix (Fin 2) (Fin 2) ℤ)).toAddMonoidHom"
+"SurfaceLattice.spots" = "def spots (S : Sublattice) : Set (Fin 2 → ℚ) := {k | ∀ s ∈ S, ∃ n : ℤ, k ⬝ᵥ (fun i => (s i : ℚ)) = n}"
+"SurfaceLattice.overlay" = "def overlay (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set (Fin 2 → ℚ) := ⋃ g ∈ G, spots (domain g S)"
+"SurfaceLattice.invariant_eq_principal" = "theorem invariant_eq_principal (ρ : GL (Fin 2) ℤ) (h3 : orderOf ρ = 3) (L : Sublattice) (hL : domain ρ L = L) : ∃ a b : ℤ, L = (⊤ : Sublattice).map (Matrix.mulVecLin (a • (1 : Matrix (Fin 2) (Fin 2) ℤ) + b • (ρ : Matrix (Fin 2) (Fin 2) ℤ))).toAddMonoidHom ∧ (L.index : ℤ) = a ^ 2 - a * b + b ^ 2"
+"SurfaceLattice.mimic_index" = "theorem mimic_index (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (S S' : Sublattice) (hS : S.FiniteIndex) (hS' : S'.FiniteIndex) (h : overlay G S = overlay G S' ∧ ¬ ∃ g ∈ G, domain g S = S') : ∃ a b : ℤ, ((S.index : ℤ) = 4 * (a ^ 2 - a * b + b ^ 2) ∧ (S'.index : ℤ) = 2 * (a ^ 2 - a * b + b ^ 2)) ∨ ((S'.index : ℤ) = 4 * (a ^ 2 - a * b + b ^ 2) ∧ (S.index : ℤ) = 2 * (a ^ 2 - a * b + b ^ 2))"
+[claim.scope]
+formal = "PROVEN for every element ρ of order 3 of GL(2,ℤ) (any basis) and every subgroup L of ℤ² with ρL = L, including L = 0 (a = b = 0, index 0 in Lean). NOT proven: uniqueness of (a, b) up to units; the number of invariant L of a given index."
+numerical = "SUPPORTED: the number of mimic classes up to index N agrees with the number of ideals of ℤ[ω] of norm at most N/4 for N = 49, 100, 200 (computations/tool_crosscheck)."
+physical = "N/A: a statement about lattices; its use for superstructures carries the assumptions of p1-h2-mimic-iff."
+literature = "The index values are the norms of the Eisenstein integers (Conway, Rains & Sloane 1999, Thm 2)."
+
+[[claim]]
+id = "p1-h2-domain-counts"
+statement = "Domain counts: let G be finite with a 3-fold rotation ρ and ρL = L. Every element of G of determinant 1 maps L to itself; 2L has one G-domain if L is G-invariant and exactly two otherwise; an index-2 sublattice of L has exactly three times as many G-domains as 2L (3 or 6)."
+equation = "|G·2L| = 1 (gL = L ∀ g ∈ G) or 2;  |G·S₀| = 3|G·2L| for S₀ ⊂ L of index 2"
+lean_module = "SurfaceLattice.Mimic"
+[claim.lean]
+"SurfaceLattice.Sublattice" = "abbrev Sublattice := AddSubgroup (Fin 2 → ℤ)"
+"SurfaceLattice.domain" = "def domain (g : GL (Fin 2) ℤ) (S : Sublattice) : Sublattice := S.map (Matrix.mulVecLin (g : Matrix (Fin 2) (Fin 2) ℤ)).toAddMonoidHom"
+"SurfaceLattice.doubled" = "def doubled (L : Sublattice) : Sublattice := L.map (nsmulAddMonoidHom 2)"
+"SurfaceLattice.domains" = "def domains (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set Sublattice := {T | ∃ g ∈ G, T = domain g S}"
+"SurfaceLattice.domain_eq_of_det_one" = "theorem domain_eq_of_det_one (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (ρ : GL (Fin 2) ℤ) (hρ : ρ ∈ G) (h3 : orderOf ρ = 3) (L : Sublattice) (hL : domain ρ L = L) (g : GL (Fin 2) ℤ) (hg : g ∈ G) (hdet : (g : Matrix (Fin 2) (Fin 2) ℤ).det = 1) : domain g L = L"
+"SurfaceLattice.ncard_domains_doubled" = "theorem ncard_domains_doubled (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (ρ : GL (Fin 2) ℤ) (hρ : ρ ∈ G) (h3 : orderOf ρ = 3) (L : Sublattice) (hL : domain ρ L = L) : ((∀ g ∈ G, domain g L = L) → (domains G (doubled L)).ncard = 1) ∧ (¬ (∀ g ∈ G, domain g L = L) → (domains G (doubled L)).ncard = 2)"
+"SurfaceLattice.ncard_domains_index_two" = "theorem ncard_domains_index_two (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (ρ : GL (Fin 2) ℤ) (hρ : ρ ∈ G) (h3 : orderOf ρ = 3) (L S₀ : Sublattice) (hL : domain ρ L = L) (hle : S₀ ≤ L) (hidx : S₀.relIndex L = 2) : (domains G S₀).ncard = 3 * (domains G (doubled L)).ncard"
+[claim.scope]
+formal = "PROVEN for every finite subgroup G of GL(2,ℤ) containing an element ρ of order 3 and every ρ-invariant L (any index), with the definitions pinned here; counts are `Set.ncard` of the finite set of G-domains. `[Finite G]` is needed (false for SL(2,ℤ))."
+numerical = "SUPPORTED: counts 1+3 and 2+6 in every mimic class found (computations/counterexample_search, [L] ≤ 1000)."
+physical = "ASSUMPTION: positions only (no intensities); all G-domains present; the same G generates the domains and decides equivalence; integer superstructure matrices; every point of the dual lattice observed (no extinctions)."
+literature = "The two types 1+3 and 2+6 are Sobrero's (thesis pp. 23-24)."
+
+[[claim]]
+id = "p1-h2-sobrero-cases"
+statement = "Sobrero's open cases, every finite G: a mimic pair has domain counts 1+3 or 2+6; two finite-index superlattices with at least three G-domains each and the same overlay are G-equivalent."
+equation = "Ov_G(S) = Ov_G(S') ∧ S' ∉ G·S  ⇒  {|G·S|, |G·S'|} = {1, 3} or {2, 6};  Ov_G(S) = Ov_G(S') ∧ |G·S|, |G·S'| ≥ 3  ⇒  S' ∈ G·S"
+lean_module = "SurfaceLattice.Mimic"
+[claim.lean]
+"SurfaceLattice.Sublattice" = "abbrev Sublattice := AddSubgroup (Fin 2 → ℤ)"
+"SurfaceLattice.spots" = "def spots (S : Sublattice) : Set (Fin 2 → ℚ) := {k | ∀ s ∈ S, ∃ n : ℤ, k ⬝ᵥ (fun i => (s i : ℚ)) = n}"
+"SurfaceLattice.domain" = "def domain (g : GL (Fin 2) ℤ) (S : Sublattice) : Sublattice := S.map (Matrix.mulVecLin (g : Matrix (Fin 2) (Fin 2) ℤ)).toAddMonoidHom"
+"SurfaceLattice.overlay" = "def overlay (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set (Fin 2 → ℚ) := ⋃ g ∈ G, spots (domain g S)"
+"SurfaceLattice.domains" = "def domains (G : Subgroup (GL (Fin 2) ℤ)) (S : Sublattice) : Set Sublattice := {T | ∃ g ∈ G, T = domain g S}"
+"SurfaceLattice.mimic_domain_counts" = "theorem mimic_domain_counts (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (S S' : Sublattice) (hS : S.FiniteIndex) (hS' : S'.FiniteIndex) (h : overlay G S = overlay G S' ∧ ¬ ∃ g ∈ G, domain g S = S') : ((domains G S).ncard = 1 ∧ (domains G S').ncard = 3) ∨ ((domains G S).ncard = 2 ∧ (domains G S').ncard = 6) ∨ ((domains G S).ncard = 3 ∧ (domains G S').ncard = 1) ∨ ((domains G S).ncard = 6 ∧ (domains G S').ncard = 2)"
+"SurfaceLattice.equivalent_of_three_le_domains" = "theorem equivalent_of_three_le_domains (G : Subgroup (GL (Fin 2) ℤ)) [Finite G] (S S' : Sublattice) (hS : S.FiniteIndex) (hS' : S'.FiniteIndex) (h : overlay G S = overlay G S') (h3 : 3 ≤ (domains G S).ncard) (h3' : 3 ≤ (domains G S').ncard) : ∃ g ∈ G, domain g S = S'"
+[claim.scope]
+formal = "PROVEN for every finite subgroup G of GL(2,ℤ) and finite-index sublattices, every index, with the definitions pinned here; counts are `Set.ncard` of the set of G-domains. `[Finite G]` is needed (false for GL(2,ℤ): index 4, orbits of 6 and 3 with the same overlay)."
+numerical = "SUPPORTED: no mimic with ≥3 domains on both sides in the enumerations to index 200 (python-flint) and index 600 (counterexample search); computations/tool_crosscheck."
+physical = "ASSUMPTION: positions only (no intensities); all G-domains present; the same G generates the domains and decides equivalence; integer superstructure matrices; every point of the dual lattice observed (no extinctions)."
+literature = "The question is Sobrero's (thesis ch. II, Table 3: 4mm four vs four; 6mm 3 vs 3, 3 vs 6, 6 vs 6). That 4mm and 6mm are finite subgroups of GL(2,ℤ) in the lattice basis and that his 'i domains' is the orbit size with all domains present are outside Lean."

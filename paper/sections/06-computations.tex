@@ -1,0 +1,138 @@
+\section{Exhaustive computations}\label{sec:computations}
+
+All superlattices of index $n$ are enumerated by their Hermite normal forms
+$\begin{psmallmatrix}a&b\\0&d\end{psmallmatrix}$ with $ad=n$ and $0\le b<d$, of which there are
+$\sigma(n)$, the sum of the divisors of $n$. Orbits under $G$ are formed by $S\mapsto gS$, and
+overlays are compared as finite subsets of $\T$. Computed in reciprocal space, the domains need
+the inverse transpose $g^{-\mathsf T}$ of Section~\ref{sec:setting}. Acting with $g$ instead is a
+silent error. Up to index 150 it creates hundreds to thousands of spurious coincidences for each
+hexagonal-lattice point group with a mirror or a threefold rotation.
+\status{DualAction} Every computation uses exact integer and rational
+arithmetic. The classification counts were obtained by several separately written programs, each up to its
+own bound. The bounds above index 200 and the probes of the assumptions each come from a single
+program.
+The programs for the counts are:
+\begin{itemize}
+\item a reference enumeration (index 49),
+\item an implementation on the FLINT library \cite{Hart2010} (\texttt{python-flint}~0.9.0; seven
+groups, index 49, and class counts to index 200),
+\item one in GAP~4.16.1 \cite{GAP4} (seven groups, index 49), and
+\item the check programs of the two derivations of Theorem~\ref{thm:main} (one to index 200 for
+the groups with a threefold rotation and 160 for the others, the other to index 160).
+\end{itemize}
+These programs share
+the point groups and the domain action, which were written down by hand from the lattice
+geometry. A further computation removes that common element. It takes the 17 plane groups from
+the CrystCat library \cite{CrystCat} and their point groups from the Cryst package of GAP \cite{EickGahlerNickel1997}. It expresses both in
+Cryst's own translation basis. It checks the domain action against Cryst's conjugation of
+translation subgroups by the generators of each plane group. As an independent check on the
+invariant superlattices, it compares, for $p=2$ and $3$, the maximal invariant superlattices that
+contain $p\Lam$ with the translation lattices of the maximal klassengleiche subgroups of $p$-power
+index computed by Cryst. The two agree for every symmorphic plane group. For
+$pg$, $p2mg$, $p2gg$ and $p4gm$ the klassengleiche lattices form a proper subset. This is because a glide reflection whose square, a translation, does not lie in the superlattice
+excludes it. For every plane group and every
+superlattice of index at most 200, this computation finds mimic classes only for the five groups
+with an element of order three. Each class consists of exactly the two orbits of
+Theorem~\ref{prop:suff}, one class for each orbit of $\rho$-invariant $L$. The overlay itself, the
+union of the dual lattices of the domains, is the one definition that all computations share.
+
+The enumeration up to index 49 (1987 superlattices) covers the square, rectangular, centred-rectangular and hexagonal
+lattices, under the holohedry and every point subgroup. In this range, mimic pairs occur only on the hexagonal
+lattice and only for point groups that contain the $120^\circ$ rotation. There they are exactly
+the pairs of Table~\ref{tab:2L} (Table~\ref{tab:counts}).
+\status{TabSingle}
+
+\begin{table}
+\caption{Number of $G$-orbits of superlattices of index at most 49 and number of overlay classes
+that contain more than one orbit, for every point group (Hermann--Mauguin symbol; mirror-line
+directions in degrees from $\mathbf a_1$). The 28 rows are the point subgroups of the holohedry
+of each lattice in its own basis. As integer matrix groups they realise all 13 arithmetic classes,
+several of them more than once. Conjugate groups have equal counts. The oblique lattice has
+only the groups $1$ and $2$, whose counts are those of the rows $1$ and $2$.}
+\label{tab:counts}
+\begin{center}\small
+\input{generated/counts_table}
+\end{center}
+\end{table}
+
+Theorems~\ref{thm:main} and~\ref{conj:A} predict the number of mimic classes up to index $N$,
+with both members of index at most $N$, that is, $4\idx{\Lam}{L}\le N$. It is the number of
+ideals of $\Z[\omega]$ with norm at most $N/4$. They are counted per ideal when $G$ contains no
+mirror, and per orbit under complex conjugation when it does (a self-conjugate ideal counts once). The FLINT enumeration agrees with
+this count at $N=49$, 100 and 200 for the groups $3$, $6$, $31m$ and $6mm$
+(Table~\ref{tab:prediction}). The setting $3m1$ is not listed: it has the counts of $6mm$
+(Section~\ref{sec:setting}). The FLINT enumeration also finds no mimic pairs for $4$, $4mm$ and $m$ on the square
+lattice. The $\rho$-invariant sublattices are the ideals of $\Z[\omega]$ by item~1 of the proof of
+Theorem~\ref{conj:A}. Their arithmetic is classical \cite{BernsteinSloaneWright1997,BaakeGrimm2005}. The count is not part of the Lean development.
+A separate search, written from the definitions and sharing no code with the programs above,
+looked for counterexamples to Theorem~\ref{thm:main} and Theorem~\ref{conj:A} before the
+former was proved. It covered every superlattice of index at
+most 600 under the 18 point groups of the square and hexagonal lattices in Table~\ref{tab:counts} (296\,729 superlattices; all 13 arithmetic classes of plane point
+groups). It also covered every $\rho$-invariant $L$ with $\idx{\Lam}{L}\le1000$ under the five
+hexagonal groups with a threefold axis. It further covered indices of the form $2^km$, which probe the 2-primary
+step, and 46\,000 randomly sampled superlattices up to index $10^4$. It found none: every overlay class with more than one orbit consists of exactly the two orbits of
+Theorem~\ref{prop:suff}. The random samples are not uniformly distributed over superlattices, and
+no part of the search extends the classification beyond its bounds.
+\status{ThmA}
+
+Systematic extinctions fall outside Definition~\ref{def:mimic} (Section~\ref{sec:setting}). We
+tested them in a kinematic model at normal incidence on symmorphic substrates. The full structure
+may carry one glide $\{\mu\mid\boldsymbol\lambda\}$, with $\mu$ a mirror of $G$ and
+$\boldsymbol\lambda\in\Lam$. Such a glide removes the beams on the mirror line of $\mu$ with
+$\mathbf k\cdot\boldsymbol\lambda\in\tfrac12+\Z$ (the usual glide-plane rule,
+\citeasnoun{MoritzVanHove2022}, p.~92). Extinctions created no new coincidence up to
+index 24 in any of seven plane groups, and Remark~\ref{rem:extinct} shows that this holds at
+every index. Extinctions do break pairs of Theorem~\ref{prop:suff}.
+Up to $\idx{\Lam}{2L}=64$ under $p6mm$, $p3m1$ and $p31m$, $2L$ never carried an extinguishing
+glide. Over the same range, every extinguishing glide on the index-2 member removed a spot that $2L$ shows. The
+smallest case is $S'=\langle(1,0),(0,2)\rangle$ with $\mu(x,y)=(-x+y,y)$ and
+$\boldsymbol\lambda=(0,1)$: the beam $(0,\tfrac12)$ is extinct, and no other domain of $S'$ has
+it. Extinctions can therefore only remove an ambiguity of Theorem~\ref{thm:main}, never add one,
+within this model.
+\status{Glide}
+
+\begin{remark}[extinctions create no coincidence; written argument, not in Lean]\label{rem:extinct}
+Let $P$ and $P'$ be overlays and let $E$ and $E'$ be the beams missing from the measured
+patterns $P\setminus E$ and $P'\setminus E'$, each contained in finitely many lines of $\Q^2$. If $P\setminus E=P'\setminus E'$, then $P=P'$. Let
+$\mathbf x\in P$. The coset $\mathbf x+\Z^2$ lies in $P$ and is not covered by finitely many lines,
+so it contains a point $\mathbf y$ outside $E\cup E'$. Then $\mathbf y\in P'$, and
+$\mathbf x\in P'$ because $P'$ is periodic under $\Z^2$. By symmetry $P=P'$. Glide extinctions
+at normal incidence lie on the mirror lines through the origin of the finitely many mirrors of
+$G$, so equal patterns with such
+extinctions come from equal overlays without them.
+\end{remark}
+
+\begin{table}
+\caption{Number of mimic classes with index at most $N$ on the hexagonal lattice found by
+enumeration, and in parentheses the number predicted by Theorem~\ref{thm:main} and Theorem~\ref{conj:A}.}
+\label{tab:prediction}
+\begin{center}
+\input{generated/prediction_table}
+\end{center}
+\end{table}
+
+Sobrero's four open cases can also be read off the same enumeration. His count of domains is the size
+of the orbit of a superlattice under the substrate point group, $4mm$ or $6mm$. Applying the
+substrate operations generates ``the lattices for all the equivalent domains'' and ``only
+operations that are not symmetries of the surface produce new lattices'' (\citeasnoun{Sobrero2002}, p.~13).
+His Table~3 compares all $i$ domains of one overlayer with all $j$ of the other. On the square
+substrate, four domains is the generic orbit size. On the hexagonal substrate, three domains
+means that a mirror is retained and six that none is. Table~\ref{tab:sobrero} lists, for each
+open case, how many $G$-orbits of superlattices of index at most 200 have the relevant numbers of domains.
+It also lists how many mimic classes occur. All four cases contain many structures. None of them contains
+a mimic pair, in the FLINT enumeration to index 200 or in the counterexample search to index
+600. Every mimic class found has domain counts $1+3$ or $2+6$, the two types of
+Theorem~\ref{prop:suff}. This is independent numerical evidence, within its bounds, for
+Theorem~\ref{cor:sobrero}, which covers every index.
+\status{Sobrero}
+
+\begin{table}
+\caption{Sobrero's four open cases. ``Domains'' is the number of orientations of each of the two
+overlayers compared. ``Structures'' counts $G$-orbits of superlattices of index at most 200 with that many
+domains (two numbers when they differ). The last two columns give the number of mimic classes
+found by exhaustive enumeration up to index 200 and 600.}
+\label{tab:sobrero}
+\begin{center}\small
+\input{generated/sobrero_table}
+\end{center}
+\end{table}

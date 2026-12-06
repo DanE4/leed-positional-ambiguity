@@ -1,0 +1,8 @@
+p=2 indices 1..1024 G=3 |G|=3: mimic classes=5 index tuples=[(2, 4), (8, 16), (32, 64), (128, 256), (512, 1024)]
+p=2 indices 1..1024 G=3m1 |G|=6: mimic classes=5 index tuples=[(2, 4), (8, 16), (32, 64), (128, 256), (512, 1024)]
+p=2 indices 1..1024 G=31m |G|=6: mimic classes=5 index tuples=[(2, 4), (8, 16), (32, 64), (128, 256), (512, 1024)]
+p=2 indices 1..1024 G=6 |G|=6: mimic classes=5 index tuples=[(2, 4), (8, 16), (32, 64), (128, 256), (512, 1024)]
+p=2 indices 1..1024 G=6mm |G|=12: mimic classes=5 index tuples=[(2, 4), (8, 16), (32, 64), (128, 256), (512, 1024)]
+p=2 indices 1..1024 G=4mm |G|=8: mimic classes=0 index tuples=[]
+p=2 indices 1..1024 G=2mm_p |G|=4: mimic classes=0 index tuples=[]
+p=2 indices 1..1024 G=2mm_c |G|=4: mimic classes=0 index tuples=[]

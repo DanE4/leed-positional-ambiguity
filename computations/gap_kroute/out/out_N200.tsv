@@ -1,0 +1,19 @@
+# NMAX=200 sublattices=33044
+IT	symmorphic	|P|	order3	orbits	classes	predicted	structure_ok	checkA	checkB
+1	true	1	false	33044	0	0	true	true	true
+2	true	2	false	33044	0	0	true	true	true
+3	true	2	false	17312	0	0	true	true	true
+4	false	2	false	17312	0	0	true	true	true
+5	true	2	false	17037	0	0	true	true	true
+6	true	4	false	17312	0	0	true	true	true
+7	false	4	false	17312	0	0	true	true	true
+8	false	4	false	17312	0	0	true	true	true
+9	true	4	false	17037	0	0	true	true	true
+10	true	4	false	16601	0	0	true	true	true
+11	true	8	false	8953	0	0	true	true	true
+12	false	8	false	8953	0	0	true	true	true
+13	true	3	true	11096	31	31	true	true	true
+14	true	6	true	6063	21	21	true	true	true
+15	true	6	true	6063	21	21	true	true	true
+16	true	6	true	11096	31	31	true	true	true
+17	true	12	true	6063	21	21	true	true	true

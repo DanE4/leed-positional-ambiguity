@@ -1,0 +1,9 @@
+Q2: pattern classes (S, no glide or one glide) with index(S) <= 24; pairs of distinct pattern classes with non-equivalent S
+group | S-orbits | pattern classes | aware-equal pairs: plain-equal | plain-DIFFERENT (new) | plain-equal but aware-different (broken) | same-S glide pairs with equal overlay
+p6mm | 125 | 195 | 3 | 0 | 6 | 0
+p3m1 | 125 | 160 | 3 | 0 | 3 | 0
+p31m | 125 | 160 | 3 | 0 | 3 | 0
+p3 | 173 | 173 | 3 | 0 | 0 | 0
+p6 | 173 | 173 | 3 | 0 | 0 | 0
+p4mm | 176 | 246 | 0 | 0 | 0 | 23
+p2mm | 305 | 375 | 0 | 0 | 0 | 0

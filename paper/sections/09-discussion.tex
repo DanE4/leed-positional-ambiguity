@@ -1,0 +1,124 @@
+\section{Discussion}\label{sec:discussion}
+
+The results concern spot positions, which are fixed by the two-dimensional periodicity of the
+surface. Two structures that form a mimic pair can still be told apart by intensities. The
+$p(2\times2)$ structure and three domains of $(2\times1)$ have different atoms per cell and
+different symmetry, so their intensities are expected to differ. This is not examined here. The
+classification does not claim that such patterns are undecidable by LEED. It bears on the
+textbook advice that a structural analysis must allow and test lower-symmetry models when
+domains mix \cite{MoritzVanHove2022} in one respect only. For exact positions of a complete set
+of domains of a single structure, the overlay determines the superlattice up to $G$ except for
+the listed pairs. In the Landau classification of \citeasnoun{DomanyEtAl1978}, the $(2\times1)$ and
+$(2\times2)$ states on a triangular array come from the same star of three wave vectors. This is
+the reciprocal-space form of the $p(2\times2)$ coincidence. That classification compares order
+parameters, not spot patterns, and does not say which other superlattices coincide.
+
+\paragraph{Reading a pattern.} For exact positions of a complete set of domains of one structure,
+Theorems~\ref{prop:suff}, \ref{thm:main} and~\ref{conj:A} give a rule for indexing. It is a
+written deduction from them, not a separate Lean theorem. (i)~If $G$
+has no threefold rotation, the superlattice found by indexing is the only one up to $G$
+(Corollary~\ref{thm:noC3}). (ii)~If it has one, $\rho$, an indexed superlattice $T$ has an alternative
+exactly when $T$ is a $G$-image of $2L$ or of an index-2 sublattice of $L$ for some $L$ of finite
+index with $\rho L=L$. In particular, $T$ then has index $4(a^2-ab+b^2)$ or $2(a^2-ab+b^2)$. Up to
+$G$ and, without a mirror in $G$, up to its mirror image, it is one of the cells of the corresponding
+row of Table~\ref{tab:2L} or its analogue at higher index. The
+alternative is then the other member of the row, with twice or half the cell area, and there is
+no third (Theorem~\ref{conj:A}). (iii)~Every other indexed superlattice has no alternative.
+Which domain contributes which spot also follows. The quotient $\Spots(2L)/\Spots(L)$ is a Klein
+four-group, and the spots of $2L$ that are not spots of $L$ fall into its three non-trivial
+cosets. When $L$ is $G$-invariant (the pairs with one domain against three), each coset consists of the spots that
+exactly one of the three domains of $S'$ adds to $\Spots(L)$. The spots of $L$ belong to all
+three domains. For $p(2\times2)$ and $(2\times1)$ these are the three families of half-order
+spots. Both members of this smallest pair occur in practice. Oxygen on Ru(0001) forms a
+$(2\times1)$ phase, analysed by LEED $I(V)$ \cite{Pfnur1989}, and a $p(2\times2)$ phase
+\cite{Lindroos1989}. When all three $(2\times1)$ domains are present, the two have the same spot
+positions. Anything that weights the domains unequally, such as unequal domain populations or a beam
+that samples only a few domains, therefore acts on the three families separately. At exact normal incidence a
+single structure with superlattice $2L$ and threefold symmetry gives the three families
+intensities related by the rotation, so unequal families exclude that structure. They do not exclude $2L$ itself,
+because a $2L$ structure of lower symmetry has domains of its own that share the lattice. This is
+a symmetry argument about intensities, which this paper does not otherwise examine.
+
+Each assumption of Section~\ref{sec:setting} has physical content. A surface may show only
+some of the domains, because of a vicinal miscut, step-edge alignment or preparation history.
+The pattern is then a union over a subset of each orbit. Up to index 40 and for all 18 point
+groups, such partial overlays produce no coincidence between different structures other than
+those of Theorem~\ref{prop:suff}, with one exception. For a chiral $L$ under a group with
+mirrors, one of the two mirror-related domains of $2L$ has the same spot positions as three of the six domains
+of the index-2 overlayer. The smallest case has $\idx{\Lam}{L}=7$ with indices 28 and 14 (Fig.~\ref{fig:chiral}).
+This is the coincidence of Theorem~\ref{prop:suff} for the rotation subgroup. Sobrero has
+noted it in words: ``three rotational domains of $T$ give the same pattern as one of the domains
+of $S$, while the reflected domains of $T$ cover the other domain of $S$'' (\citeasnoun{Sobrero2002},
+p.~23). What the enumeration adds is that it is the only exception up to index 40. When only one
+enantiomer of $2L$ is present, the mirror no longer relates the observed domains. The
+pattern is then classified as if the point group were~$3$.
+\status{Subsets}
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{figures/chiral_partial_domains.pdf}
+\caption{Coincidence for an incomplete set of domains (hexagonal substrate, point group $6mm$;
+computed, exact kinematic spot positions). $L=(\sqrt7\times\sqrt7)R19.1^\circ$ is chiral: it is
+invariant under the $120^\circ$ rotation but not under the mirror. (a)~Real space: cells of
+$2L=(2\sqrt7\times2\sqrt7)R19.1^\circ$ (black) and of its mirror image $2\sigma L$ (grey dashed),
+with the three index-2 sublattices $D_1,D_2,D_3$ of $L$ (solid, dashed and dotted). These are three
+of the six domains of an index-14 overlayer. (b)~Reciprocal space for
+$\lvert\mathbf q\rvert\le0.6\lvert\mathbf b_1\rvert$ with one enantiomer present: spots unique to
+$D_1,D_2,D_3$ (circle, square, triangle) and spots of $L$ shared by all three domains (open
+hexagons) together give exactly the spots of $2L$ alone. (c)~Adding the mirror enantiomer
+$2\sigma L$ introduces the extra spots marked $\times$ alongside the $2L$ pattern (black dots).
+With all domains present, both enantiomers of $2L$ together match all six domains of the index-14
+overlayer (Theorem~\ref{prop:suff}).}
+\label{fig:chiral}
+\end{figure}
+The point group that generates the domains can also be smaller than the one used to decide
+equivalence. For example, superlattices may be named up to the holohedry of the substrate lattice while the domains
+are generated by the smaller point group of the truncated substrate. The two roles of $G$ then
+separate. Up to index 200 this changes neither which classes contain mimics nor their number.
+It does make the equivalence classes coarser than what the pattern can resolve: most
+equivalence classes then contain domain orbits with different overlays. Our tables are given for
+every subgroup of the holohedry so that they can be read with the surface point group.
+\status{GroupRoles}
+Incommensurate overlayers lie outside the commensurate setting altogether. Coincidence
+structures enter only through their common superlattice (Section~\ref{sec:setting}).
+The classification is also about a single structure. When two structures coexist, their joint
+pattern can coincide with that of a third without any threefold axis, for example
+$p(2\times2)=(2\times1)[2]\cup c(2\times2)$ under $4mm$, where $[2]$ denotes two rotational
+domains. An enumeration by a single program, up to index 16 only, lists such cases. They are
+not covered by the theorems.
+\status{TabPair}
+
+The classification is exact. In an experiment positions are measured with finite precision and
+weak spots are missed, so equality of patterns is replaced by equality within a tolerance.
+Patterns that are distinct here, such as $p(2\times2)$ and two domains of $(2\times1)$ on a
+square substrate, which differ by the $(\tfrac12,\tfrac12)$ spots only, may then be confused. With a
+position tolerance alone the list of ambiguous pairs can only grow. Missed spots are not analysed. The theorems say nothing about that situation. In
+particular, Corollary~\ref{thm:noC3} does not state that superlattices on square or rectangular
+substrates can be identified from a measured pattern.
+
+\section{Conclusions}\label{sec:conclusions}
+
+For exact spot positions of a single structure with all domains present, the superlattices that cannot be told apart
+are known completely. A pair exists only when the point group contains a threefold rotation.
+It then consists of a domain of a doubled lattice $2L$, with $L$ invariant under the rotation,
+and a domain of a sublattice of index two in $L$ (Theorem~\ref{thm:main}). The indices are $4n$ and $2n$ with
+$n=a^2-ab+b^2$. The superlattices that share the overlay of a pair form exactly two orbits, and the domain
+numbers are one against three or two against six (Theorem~\ref{conj:A}). The existence of these
+pairs, and their uniqueness when one overlayer has at most two domains, were known
+\cite{Sobrero2002}. The result here is that there are no others at all. The four cases left open
+there are settled when his domain count is read as the number of lattice orientations: two superlattices not related by $G$, with at least three domains each, never coincide
+(Theorem~\ref{cor:sobrero}). On square, rectangular, centred-rectangular
+and oblique lattices, and on hexagonal lattices without a threefold axis in the point group, the
+exact spot positions of a complete set of domains of one structure determine the superlattice up to the point
+group. This follows by an elementary argument (Remark~\ref{rem:short}).
+
+The Lean statements of Table~\ref{tab:lean} are kernel-checked, so their correctness does not rest
+on the written proofs or on the computations. Checking that they match the printed theorems is a
+matter of reading them. The short written steps that remain are listed in
+Section~\ref{sec:formal}. Their reach is set by the assumptions: positions only,
+every domain present, one point group, integer superstructure matrices, no extinctions. The
+enumerations indicate what changes when an assumption is dropped. In a kinematic model with one
+glide on a symmorphic substrate, extinctions removed coincidences and added none in the range examined (Section~\ref{sec:computations}). An incomplete set of domains adds the single-enantiomer coincidence
+described by Sobrero. Two coexisting structures can coincide with a third
+without a threefold axis (one program, index at most 16). Finite positional accuracy, undetected spots and the comparison with measured patterns
+are outside the scope of this paper.

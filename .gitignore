@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.partial
+.DS_Store
+/lean/.lake
+
+# paper build output (make paper); paper/main.pdf is committed
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk

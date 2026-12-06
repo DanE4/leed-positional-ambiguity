@@ -1,0 +1,79 @@
+\section{Formal verification}\label{sec:formal}
+
+Theorems~\ref{thm:H0}, \ref{thm:H1}, \ref{prop:suff}, \ref{thm:main}, \ref{conj:A}
+and~\ref{cor:sobrero} and Corollary~\ref{thm:noC3} are proved in the Lean~4 proof assistant
+\cite{Lean4} with the Mathlib library \cite{Mathlib2020}. The proofs contain no unproved steps
+(\texttt{sorry}) and no \texttt{native\_decide}. The axiom audit reports only Lean's standard
+axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. Table~\ref{tab:lean}
+lists the declarations. The Lean statement text of each one is recorded, and a project test fails
+if it changes. That the Lean statements say what the printed theorems say rests on reading them.
+No machine check covers this reading. The trusted base is thus the Lean kernel with these three
+axioms, our definitions of Appendix~\ref{app:lean} and the Mathlib definitions that they and the
+statements use, and that reading.
+
+The numbers of domains are counted with \texttt{Set.ncard}, which is $0$ for an infinite set. This
+cannot occur, because $G$ is finite. In Lean the aperture theorem holds in any seminormed abelian
+group, and the covering theorem for any group and any family of subgroups. All theorems of
+Section~\ref{sec:mimic} use one set of Lean definitions of spot set, domain and overlay. These
+definitions transcribe those of Section~\ref{sec:setting}. They are printed, with the main
+statements, in Appendix~\ref{app:lean}.
+
+\begin{table}
+\caption{Lean definitions and theorems (namespace \texttt{SurfaceLattice}) behind
+Theorems~\ref{thm:H0}, \ref{thm:H1}, \ref{prop:suff}, \ref{thm:main}, \ref{conj:A}
+and~\ref{cor:sobrero} and Corollary~\ref{thm:noC3}.}
+\label{tab:lean}
+\begin{center}\small
+\input{generated/lean_table}
+\end{center}
+\end{table}
+
+\begin{sloppypar}
+Theorem~\ref{thm:main} is the Lean theorem \texttt{mimic\_iff}. Its statement is the one approved
+before the proof was attempted. It covers every finite subgroup of $\mathrm{GL}(2,\Z)$, with no
+list of point groups. The index formulas and the orbit structure of Theorem~\ref{conj:A} are
+separate Lean theorems. Five of them do not use Theorem~\ref{thm:main}:
+\texttt{invariant\_eq\_principal}, \texttt{mimicPair\_index},
+\texttt{domain\_eq\_of\_det\_one}, \texttt{ncard\_domains\_doubled} and
+\texttt{ncard\_domains\_index\_two}. Two are proved from it and hold for an arbitrary mimic pair:
+\texttt{mimic\_index} and \texttt{overlay\_class}. The covering lemma in the form used for
+diffraction patterns is also a Lean theorem, \texttt{cyclic\_not\_imitated}, with three
+companions. The statements of these theorems were fixed before the proofs were
+attempted. So were the two statements of Theorem~\ref{cor:sobrero},
+\texttt{mimic\_domain\_counts} and \texttt{equivalent\_of\_three\_le\_domains}.
+\end{sloppypar}
+
+The following are written steps and are not Lean theorems:
+\begin{itemize}
+\item the list of lattices in Corollary~\ref{thm:noC3}
+\item Remark~\ref{rem:short}
+\item the application of Theorem~\ref{thm:H0} to overlays (their periodicity under $\Z^2$ and the
+passage to Cartesian coordinates)
+\item the remark of Section~\ref{sec:setting} that domains and overlays depend on $G$ only through
+$\langle G,-1\rangle$
+\item the translation of equal overlays into unions of conjugates (Section~\ref{sec:known})
+\item the mirror clause of item~3 of Theorem~\ref{conj:A}, which is the contrapositive of
+\texttt{domain\_eq\_of\_det\_one}
+\item the example after Theorem~\ref{cor:sobrero} showing that finiteness of $G$ is needed
+\item the version of Theorem~\ref{thm:H0} for a ball about any centre
+\item Remark~\ref{rem:extinct}
+\item the instantiation of \texttt{overlay\_class} at the pair $2L,S'$ in item~2 of
+Theorem~\ref{conj:A} and the transfer of items~1--3 to every mimic pair after its proof
+\item the finiteness of the index of $L$ in Theorem~\ref{thm:main}
+\item the larger indices of mimic pairs quoted in the caption of Table~\ref{tab:2L}, which follow from the norms
+$a^2-ab+b^2$
+\item the number of mimic classes up to index $N$ that Section~\ref{sec:computations} derives from
+Theorems~\ref{thm:main} and~\ref{conj:A}
+\item the Wood names and matrices of Table~\ref{tab:2L}, which are computed and checked by a
+script
+\item the rule for reading a pattern in Section~\ref{sec:discussion} (its remark on intensities
+is a physical argument, not a written proof step)
+\item the application of Theorem~\ref{cor:sobrero} to Sobrero's cases (the choice $G=4mm$, $6mm$
+and the reading of his count of domains).
+\end{itemize}
+The lemmas of Section~\ref{sec:proof} as written are not Lean theorems either. Their Lean
+counterparts are internal to the proof of Theorem~\ref{thm:main}.
+
+What the formal proofs establish is the mathematics of Definition~\ref{def:mimic}. That this
+definition describes a measured pattern rests on the assumptions of Section~\ref{sec:setting}.
+No proof checks these assumptions.

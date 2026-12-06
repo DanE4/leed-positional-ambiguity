@@ -1,0 +1,385 @@
+p3	index=1=2^0*1	G-orbits_tested=1	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1}	violations=0
+p3	index=2=2^1*1	G-orbits_tested=1	with_partner=1	predicted_family=1	class_orbit_count_hist={2: 1}	violations=0
+p3	index=4=2^2*1	G-orbits_tested=3	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2, 2: 1}	violations=0
+p3	index=8=2^3*1	G-orbits_tested=5	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 4, 2: 1}	violations=0
+p3	index=16=2^4*1	G-orbits_tested=11	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 10, 2: 1}	violations=0
+p3	index=32=2^5*1	G-orbits_tested=21	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 20, 2: 1}	violations=0
+p3	index=64=2^6*1	G-orbits_tested=43	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 42, 2: 1}	violations=0
+p3	index=128=2^7*1	G-orbits_tested=85	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 84, 2: 1}	violations=0
+p3	index=256=2^8*1	G-orbits_tested=171	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 170, 2: 1}	violations=0
+p3	index=512=2^9*1	G-orbits_tested=341	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 340, 2: 1}	violations=0
+p3	index=1024=2^10*1	G-orbits_tested=683	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 682, 2: 1}	violations=0
+p3	index=2048=2^11*1	G-orbits_tested=1365	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1364, 2: 1}	violations=0
+p3	index=4096=2^12*1	G-orbits_tested=2731	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2730, 2: 1}	violations=0
+p3	index=3=2^0*3	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p3	index=6=2^1*3	G-orbits_tested=4	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 3, 2: 1}	violations=0
+p3	index=12=2^2*3	G-orbits_tested=10	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 9, 2: 1}	violations=0
+p3	index=24=2^3*3	G-orbits_tested=20	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 19, 2: 1}	violations=0
+p3	index=48=2^4*3	G-orbits_tested=42	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 41, 2: 1}	violations=0
+p3	index=96=2^5*3	G-orbits_tested=84	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 83, 2: 1}	violations=0
+p3	index=192=2^6*3	G-orbits_tested=170	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 169, 2: 1}	violations=0
+p3	index=384=2^7*3	G-orbits_tested=340	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 339, 2: 1}	violations=0
+p3	index=768=2^8*3	G-orbits_tested=682	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 681, 2: 1}	violations=0
+p3	index=1536=2^9*3	G-orbits_tested=1364	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1363, 2: 1}	violations=0
+p3	index=3072=2^10*3	G-orbits_tested=2730	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2729, 2: 1}	violations=0
+p3	index=5=2^0*5	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p3	index=10=2^1*5	G-orbits_tested=6	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 6}	violations=0
+p3	index=20=2^2*5	G-orbits_tested=14	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 14}	violations=0
+p3	index=40=2^3*5	G-orbits_tested=30	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 30}	violations=0
+p3	index=80=2^4*5	G-orbits_tested=62	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 62}	violations=0
+p3	index=160=2^5*5	G-orbits_tested=126	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 126}	violations=0
+p3	index=320=2^6*5	G-orbits_tested=254	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 254}	violations=0
+p3	index=640=2^7*5	G-orbits_tested=510	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 510}	violations=0
+p3	index=1280=2^8*5	G-orbits_tested=1022	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1022}	violations=0
+p3	index=2560=2^9*5	G-orbits_tested=2046	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2046}	violations=0
+p3	index=7=2^0*7	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p3	index=14=2^1*7	G-orbits_tested=8	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 6, 2: 2}	violations=0
+p3	index=28=2^2*7	G-orbits_tested=20	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 18, 2: 2}	violations=0
+p3	index=56=2^3*7	G-orbits_tested=40	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 38, 2: 2}	violations=0
+p3	index=112=2^4*7	G-orbits_tested=84	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 82, 2: 2}	violations=0
+p3	index=224=2^5*7	G-orbits_tested=168	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 166, 2: 2}	violations=0
+p3	index=448=2^6*7	G-orbits_tested=340	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 338, 2: 2}	violations=0
+p3	index=896=2^7*7	G-orbits_tested=680	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 678, 2: 2}	violations=0
+p3	index=1792=2^8*7	G-orbits_tested=1364	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 1362, 2: 2}	violations=0
+p3	index=3584=2^9*7	G-orbits_tested=2728	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 2726, 2: 2}	violations=0
+p3	index=9=2^0*9	G-orbits_tested=5	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 5}	violations=0
+p3	index=18=2^1*9	G-orbits_tested=13	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 12, 2: 1}	violations=0
+p3	index=36=2^2*9	G-orbits_tested=31	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 30, 2: 1}	violations=0
+p3	index=72=2^3*9	G-orbits_tested=65	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 64, 2: 1}	violations=0
+p3	index=144=2^4*9	G-orbits_tested=135	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 134, 2: 1}	violations=0
+p3	index=288=2^5*9	G-orbits_tested=273	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 272, 2: 1}	violations=0
+p3	index=576=2^6*9	G-orbits_tested=551	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 550, 2: 1}	violations=0
+p3	index=1152=2^7*9	G-orbits_tested=1105	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1104, 2: 1}	violations=0
+p3	index=2304=2^8*9	G-orbits_tested=2215	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2214, 2: 1}	violations=0
+p3	index=13=2^0*13	G-orbits_tested=6	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 6}	violations=0
+p3	index=26=2^1*13	G-orbits_tested=14	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 12, 2: 2}	violations=0
+p3	index=52=2^2*13	G-orbits_tested=34	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 32, 2: 2}	violations=0
+p3	index=104=2^3*13	G-orbits_tested=70	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 68, 2: 2}	violations=0
+p3	index=208=2^4*13	G-orbits_tested=146	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 144, 2: 2}	violations=0
+p3	index=416=2^5*13	G-orbits_tested=294	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 292, 2: 2}	violations=0
+p3	index=832=2^6*13	G-orbits_tested=594	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 592, 2: 2}	violations=0
+p3	index=1664=2^7*13	G-orbits_tested=1190	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 1188, 2: 2}	violations=0
+p3	index=3328=2^8*13	G-orbits_tested=2386	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 2384, 2: 2}	violations=0
+p3	index=21=2^0*21	G-orbits_tested=12	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 12}	violations=0
+p3	index=42=2^1*21	G-orbits_tested=32	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 30, 2: 2}	violations=0
+p3	index=84=2^2*21	G-orbits_tested=76	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 74, 2: 2}	violations=0
+p3	index=168=2^3*21	G-orbits_tested=160	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 158, 2: 2}	violations=0
+p3	index=336=2^4*21	G-orbits_tested=332	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 330, 2: 2}	violations=0
+p3	index=672=2^5*21	G-orbits_tested=672	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 670, 2: 2}	violations=0
+p3	index=1344=2^6*21	G-orbits_tested=1356	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 1354, 2: 2}	violations=0
+p3	index=2688=2^7*21	G-orbits_tested=2720	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 2718, 2: 2}	violations=0
+p3	index=49=2^0*49	G-orbits_tested=21	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 21}	violations=0
+p3	index=98=2^1*49	G-orbits_tested=57	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 54, 2: 3}	violations=0
+p3	index=196=2^2*49	G-orbits_tested=135	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 132, 2: 3}	violations=0
+p3	index=392=2^3*49	G-orbits_tested=285	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 282, 2: 3}	violations=0
+p3	index=784=2^4*49	G-orbits_tested=591	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 588, 2: 3}	violations=0
+p3	index=1568=2^5*49	G-orbits_tested=1197	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 1194, 2: 3}	violations=0
+p3	index=3136=2^6*49	G-orbits_tested=2415	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 2412, 2: 3}	violations=0
+p31m	index=1=2^0*1	G-orbits_tested=1	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1}	violations=0
+p31m	index=2=2^1*1	G-orbits_tested=1	with_partner=1	predicted_family=1	class_orbit_count_hist={2: 1}	violations=0
+p31m	index=4=2^2*1	G-orbits_tested=3	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2, 2: 1}	violations=0
+p31m	index=8=2^3*1	G-orbits_tested=5	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 4, 2: 1}	violations=0
+p31m	index=16=2^4*1	G-orbits_tested=9	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 8, 2: 1}	violations=0
+p31m	index=32=2^5*1	G-orbits_tested=15	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 14, 2: 1}	violations=0
+p31m	index=64=2^6*1	G-orbits_tested=27	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 26, 2: 1}	violations=0
+p31m	index=128=2^7*1	G-orbits_tested=49	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 48, 2: 1}	violations=0
+p31m	index=256=2^8*1	G-orbits_tested=93	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 92, 2: 1}	violations=0
+p31m	index=512=2^9*1	G-orbits_tested=179	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 178, 2: 1}	violations=0
+p31m	index=1024=2^10*1	G-orbits_tested=351	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 350, 2: 1}	violations=0
+p31m	index=2048=2^11*1	G-orbits_tested=693	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 692, 2: 1}	violations=0
+p31m	index=4096=2^12*1	G-orbits_tested=1377	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1376, 2: 1}	violations=0
+p31m	index=3=2^0*3	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p31m	index=6=2^1*3	G-orbits_tested=3	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2, 2: 1}	violations=0
+p31m	index=12=2^2*3	G-orbits_tested=8	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 7, 2: 1}	violations=0
+p31m	index=24=2^3*3	G-orbits_tested=15	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 14, 2: 1}	violations=0
+p31m	index=48=2^4*3	G-orbits_tested=28	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 27, 2: 1}	violations=0
+p31m	index=96=2^5*3	G-orbits_tested=51	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 50, 2: 1}	violations=0
+p31m	index=192=2^6*3	G-orbits_tested=96	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 95, 2: 1}	violations=0
+p31m	index=384=2^7*3	G-orbits_tested=183	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 182, 2: 1}	violations=0
+p31m	index=768=2^8*3	G-orbits_tested=356	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 355, 2: 1}	violations=0
+p31m	index=1536=2^9*3	G-orbits_tested=699	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 698, 2: 1}	violations=0
+p31m	index=3072=2^10*3	G-orbits_tested=1384	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1383, 2: 1}	violations=0
+p31m	index=5=2^0*5	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p31m	index=10=2^1*5	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p31m	index=20=2^2*5	G-orbits_tested=10	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 10}	violations=0
+p31m	index=40=2^3*5	G-orbits_tested=20	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 20}	violations=0
+p31m	index=80=2^4*5	G-orbits_tested=38	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 38}	violations=0
+p31m	index=160=2^5*5	G-orbits_tested=72	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 72}	violations=0
+p31m	index=320=2^6*5	G-orbits_tested=138	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 138}	violations=0
+p31m	index=640=2^7*5	G-orbits_tested=268	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 268}	violations=0
+p31m	index=1280=2^8*5	G-orbits_tested=526	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 526}	violations=0
+p31m	index=2560=2^9*5	G-orbits_tested=1040	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1040}	violations=0
+p31m	index=7=2^0*7	G-orbits_tested=3	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 3}	violations=0
+p31m	index=14=2^1*7	G-orbits_tested=5	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 4, 2: 1}	violations=0
+p31m	index=28=2^2*7	G-orbits_tested=13	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 12, 2: 1}	violations=0
+p31m	index=56=2^3*7	G-orbits_tested=25	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 24, 2: 1}	violations=0
+p31m	index=112=2^4*7	G-orbits_tested=49	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 48, 2: 1}	violations=0
+p31m	index=224=2^5*7	G-orbits_tested=93	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 92, 2: 1}	violations=0
+p31m	index=448=2^6*7	G-orbits_tested=181	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 180, 2: 1}	violations=0
+p31m	index=896=2^7*7	G-orbits_tested=353	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 352, 2: 1}	violations=0
+p31m	index=1792=2^8*7	G-orbits_tested=697	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 696, 2: 1}	violations=0
+p31m	index=3584=2^9*7	G-orbits_tested=1381	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1380, 2: 1}	violations=0
+p31m	index=9=2^0*9	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p31m	index=18=2^1*9	G-orbits_tested=8	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 7, 2: 1}	violations=0
+p31m	index=36=2^2*9	G-orbits_tested=20	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 19, 2: 1}	violations=0
+p31m	index=72=2^3*9	G-orbits_tested=40	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 39, 2: 1}	violations=0
+p31m	index=144=2^4*9	G-orbits_tested=78	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 77, 2: 1}	violations=0
+p31m	index=288=2^5*9	G-orbits_tested=150	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 149, 2: 1}	violations=0
+p31m	index=576=2^6*9	G-orbits_tested=292	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 291, 2: 1}	violations=0
+p31m	index=1152=2^7*9	G-orbits_tested=572	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 571, 2: 1}	violations=0
+p31m	index=2304=2^8*9	G-orbits_tested=1130	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1129, 2: 1}	violations=0
+p31m	index=13=2^0*13	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p31m	index=26=2^1*13	G-orbits_tested=8	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 7, 2: 1}	violations=0
+p31m	index=52=2^2*13	G-orbits_tested=20	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 19, 2: 1}	violations=0
+p31m	index=104=2^3*13	G-orbits_tested=40	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 39, 2: 1}	violations=0
+p31m	index=208=2^4*13	G-orbits_tested=80	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 79, 2: 1}	violations=0
+p31m	index=416=2^5*13	G-orbits_tested=156	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 155, 2: 1}	violations=0
+p31m	index=832=2^6*13	G-orbits_tested=308	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 307, 2: 1}	violations=0
+p31m	index=1664=2^7*13	G-orbits_tested=608	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 607, 2: 1}	violations=0
+p31m	index=3328=2^8*13	G-orbits_tested=1208	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1207, 2: 1}	violations=0
+p31m	index=21=2^0*21	G-orbits_tested=8	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 8}	violations=0
+p31m	index=42=2^1*21	G-orbits_tested=18	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 17, 2: 1}	violations=0
+p31m	index=84=2^2*21	G-orbits_tested=44	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 43, 2: 1}	violations=0
+p31m	index=168=2^3*21	G-orbits_tested=90	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 89, 2: 1}	violations=0
+p31m	index=336=2^4*21	G-orbits_tested=180	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 179, 2: 1}	violations=0
+p31m	index=672=2^5*21	G-orbits_tested=354	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 353, 2: 1}	violations=0
+p31m	index=1344=2^6*21	G-orbits_tested=700	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 699, 2: 1}	violations=0
+p31m	index=2688=2^7*21	G-orbits_tested=1386	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1385, 2: 1}	violations=0
+p31m	index=49=2^0*49	G-orbits_tested=12	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 12}	violations=0
+p31m	index=98=2^1*49	G-orbits_tested=30	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 28, 2: 2}	violations=0
+p31m	index=196=2^2*49	G-orbits_tested=72	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 70, 2: 2}	violations=0
+p31m	index=392=2^3*49	G-orbits_tested=150	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 148, 2: 2}	violations=0
+p31m	index=784=2^4*49	G-orbits_tested=306	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 304, 2: 2}	violations=0
+p31m	index=1568=2^5*49	G-orbits_tested=612	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 610, 2: 2}	violations=0
+p31m	index=3136=2^6*49	G-orbits_tested=1224	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 1222, 2: 2}	violations=0
+p3m1	index=1=2^0*1	G-orbits_tested=1	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1}	violations=0
+p3m1	index=2=2^1*1	G-orbits_tested=1	with_partner=1	predicted_family=1	class_orbit_count_hist={2: 1}	violations=0
+p3m1	index=4=2^2*1	G-orbits_tested=3	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2, 2: 1}	violations=0
+p3m1	index=8=2^3*1	G-orbits_tested=5	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 4, 2: 1}	violations=0
+p3m1	index=16=2^4*1	G-orbits_tested=9	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 8, 2: 1}	violations=0
+p3m1	index=32=2^5*1	G-orbits_tested=15	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 14, 2: 1}	violations=0
+p3m1	index=64=2^6*1	G-orbits_tested=27	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 26, 2: 1}	violations=0
+p3m1	index=128=2^7*1	G-orbits_tested=49	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 48, 2: 1}	violations=0
+p3m1	index=256=2^8*1	G-orbits_tested=93	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 92, 2: 1}	violations=0
+p3m1	index=512=2^9*1	G-orbits_tested=179	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 178, 2: 1}	violations=0
+p3m1	index=1024=2^10*1	G-orbits_tested=351	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 350, 2: 1}	violations=0
+p3m1	index=2048=2^11*1	G-orbits_tested=693	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 692, 2: 1}	violations=0
+p3m1	index=4096=2^12*1	G-orbits_tested=1377	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1376, 2: 1}	violations=0
+p3m1	index=3=2^0*3	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p3m1	index=6=2^1*3	G-orbits_tested=3	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2, 2: 1}	violations=0
+p3m1	index=12=2^2*3	G-orbits_tested=8	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 7, 2: 1}	violations=0
+p3m1	index=24=2^3*3	G-orbits_tested=15	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 14, 2: 1}	violations=0
+p3m1	index=48=2^4*3	G-orbits_tested=28	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 27, 2: 1}	violations=0
+p3m1	index=96=2^5*3	G-orbits_tested=51	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 50, 2: 1}	violations=0
+p3m1	index=192=2^6*3	G-orbits_tested=96	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 95, 2: 1}	violations=0
+p3m1	index=384=2^7*3	G-orbits_tested=183	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 182, 2: 1}	violations=0
+p3m1	index=768=2^8*3	G-orbits_tested=356	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 355, 2: 1}	violations=0
+p3m1	index=1536=2^9*3	G-orbits_tested=699	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 698, 2: 1}	violations=0
+p3m1	index=3072=2^10*3	G-orbits_tested=1384	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1383, 2: 1}	violations=0
+p3m1	index=5=2^0*5	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p3m1	index=10=2^1*5	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p3m1	index=20=2^2*5	G-orbits_tested=10	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 10}	violations=0
+p3m1	index=40=2^3*5	G-orbits_tested=20	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 20}	violations=0
+p3m1	index=80=2^4*5	G-orbits_tested=38	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 38}	violations=0
+p3m1	index=160=2^5*5	G-orbits_tested=72	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 72}	violations=0
+p3m1	index=320=2^6*5	G-orbits_tested=138	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 138}	violations=0
+p3m1	index=640=2^7*5	G-orbits_tested=268	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 268}	violations=0
+p3m1	index=1280=2^8*5	G-orbits_tested=526	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 526}	violations=0
+p3m1	index=2560=2^9*5	G-orbits_tested=1040	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1040}	violations=0
+p3m1	index=7=2^0*7	G-orbits_tested=3	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 3}	violations=0
+p3m1	index=14=2^1*7	G-orbits_tested=5	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 4, 2: 1}	violations=0
+p3m1	index=28=2^2*7	G-orbits_tested=13	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 12, 2: 1}	violations=0
+p3m1	index=56=2^3*7	G-orbits_tested=25	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 24, 2: 1}	violations=0
+p3m1	index=112=2^4*7	G-orbits_tested=49	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 48, 2: 1}	violations=0
+p3m1	index=224=2^5*7	G-orbits_tested=93	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 92, 2: 1}	violations=0
+p3m1	index=448=2^6*7	G-orbits_tested=181	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 180, 2: 1}	violations=0
+p3m1	index=896=2^7*7	G-orbits_tested=353	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 352, 2: 1}	violations=0
+p3m1	index=1792=2^8*7	G-orbits_tested=697	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 696, 2: 1}	violations=0
+p3m1	index=3584=2^9*7	G-orbits_tested=1381	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1380, 2: 1}	violations=0
+p3m1	index=9=2^0*9	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p3m1	index=18=2^1*9	G-orbits_tested=8	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 7, 2: 1}	violations=0
+p3m1	index=36=2^2*9	G-orbits_tested=20	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 19, 2: 1}	violations=0
+p3m1	index=72=2^3*9	G-orbits_tested=40	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 39, 2: 1}	violations=0
+p3m1	index=144=2^4*9	G-orbits_tested=78	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 77, 2: 1}	violations=0
+p3m1	index=288=2^5*9	G-orbits_tested=150	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 149, 2: 1}	violations=0
+p3m1	index=576=2^6*9	G-orbits_tested=292	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 291, 2: 1}	violations=0
+p3m1	index=1152=2^7*9	G-orbits_tested=572	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 571, 2: 1}	violations=0
+p3m1	index=2304=2^8*9	G-orbits_tested=1130	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1129, 2: 1}	violations=0
+p3m1	index=13=2^0*13	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p3m1	index=26=2^1*13	G-orbits_tested=8	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 7, 2: 1}	violations=0
+p3m1	index=52=2^2*13	G-orbits_tested=20	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 19, 2: 1}	violations=0
+p3m1	index=104=2^3*13	G-orbits_tested=40	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 39, 2: 1}	violations=0
+p3m1	index=208=2^4*13	G-orbits_tested=80	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 79, 2: 1}	violations=0
+p3m1	index=416=2^5*13	G-orbits_tested=156	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 155, 2: 1}	violations=0
+p3m1	index=832=2^6*13	G-orbits_tested=308	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 307, 2: 1}	violations=0
+p3m1	index=1664=2^7*13	G-orbits_tested=608	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 607, 2: 1}	violations=0
+p3m1	index=3328=2^8*13	G-orbits_tested=1208	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1207, 2: 1}	violations=0
+p3m1	index=21=2^0*21	G-orbits_tested=8	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 8}	violations=0
+p3m1	index=42=2^1*21	G-orbits_tested=18	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 17, 2: 1}	violations=0
+p3m1	index=84=2^2*21	G-orbits_tested=44	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 43, 2: 1}	violations=0
+p3m1	index=168=2^3*21	G-orbits_tested=90	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 89, 2: 1}	violations=0
+p3m1	index=336=2^4*21	G-orbits_tested=180	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 179, 2: 1}	violations=0
+p3m1	index=672=2^5*21	G-orbits_tested=354	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 353, 2: 1}	violations=0
+p3m1	index=1344=2^6*21	G-orbits_tested=700	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 699, 2: 1}	violations=0
+p3m1	index=2688=2^7*21	G-orbits_tested=1386	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1385, 2: 1}	violations=0
+p3m1	index=49=2^0*49	G-orbits_tested=12	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 12}	violations=0
+p3m1	index=98=2^1*49	G-orbits_tested=30	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 28, 2: 2}	violations=0
+p3m1	index=196=2^2*49	G-orbits_tested=72	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 70, 2: 2}	violations=0
+p3m1	index=392=2^3*49	G-orbits_tested=150	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 148, 2: 2}	violations=0
+p3m1	index=784=2^4*49	G-orbits_tested=306	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 304, 2: 2}	violations=0
+p3m1	index=1568=2^5*49	G-orbits_tested=612	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 610, 2: 2}	violations=0
+p3m1	index=3136=2^6*49	G-orbits_tested=1224	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 1222, 2: 2}	violations=0
+p6	index=1=2^0*1	G-orbits_tested=1	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1}	violations=0
+p6	index=2=2^1*1	G-orbits_tested=1	with_partner=1	predicted_family=1	class_orbit_count_hist={2: 1}	violations=0
+p6	index=4=2^2*1	G-orbits_tested=3	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2, 2: 1}	violations=0
+p6	index=8=2^3*1	G-orbits_tested=5	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 4, 2: 1}	violations=0
+p6	index=16=2^4*1	G-orbits_tested=11	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 10, 2: 1}	violations=0
+p6	index=32=2^5*1	G-orbits_tested=21	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 20, 2: 1}	violations=0
+p6	index=64=2^6*1	G-orbits_tested=43	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 42, 2: 1}	violations=0
+p6	index=128=2^7*1	G-orbits_tested=85	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 84, 2: 1}	violations=0
+p6	index=256=2^8*1	G-orbits_tested=171	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 170, 2: 1}	violations=0
+p6	index=512=2^9*1	G-orbits_tested=341	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 340, 2: 1}	violations=0
+p6	index=1024=2^10*1	G-orbits_tested=683	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 682, 2: 1}	violations=0
+p6	index=2048=2^11*1	G-orbits_tested=1365	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1364, 2: 1}	violations=0
+p6	index=4096=2^12*1	G-orbits_tested=2731	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2730, 2: 1}	violations=0
+p6	index=3=2^0*3	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p6	index=6=2^1*3	G-orbits_tested=4	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 3, 2: 1}	violations=0
+p6	index=12=2^2*3	G-orbits_tested=10	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 9, 2: 1}	violations=0
+p6	index=24=2^3*3	G-orbits_tested=20	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 19, 2: 1}	violations=0
+p6	index=48=2^4*3	G-orbits_tested=42	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 41, 2: 1}	violations=0
+p6	index=96=2^5*3	G-orbits_tested=84	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 83, 2: 1}	violations=0
+p6	index=192=2^6*3	G-orbits_tested=170	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 169, 2: 1}	violations=0
+p6	index=384=2^7*3	G-orbits_tested=340	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 339, 2: 1}	violations=0
+p6	index=768=2^8*3	G-orbits_tested=682	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 681, 2: 1}	violations=0
+p6	index=1536=2^9*3	G-orbits_tested=1364	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1363, 2: 1}	violations=0
+p6	index=3072=2^10*3	G-orbits_tested=2730	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2729, 2: 1}	violations=0
+p6	index=5=2^0*5	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p6	index=10=2^1*5	G-orbits_tested=6	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 6}	violations=0
+p6	index=20=2^2*5	G-orbits_tested=14	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 14}	violations=0
+p6	index=40=2^3*5	G-orbits_tested=30	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 30}	violations=0
+p6	index=80=2^4*5	G-orbits_tested=62	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 62}	violations=0
+p6	index=160=2^5*5	G-orbits_tested=126	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 126}	violations=0
+p6	index=320=2^6*5	G-orbits_tested=254	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 254}	violations=0
+p6	index=640=2^7*5	G-orbits_tested=510	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 510}	violations=0
+p6	index=1280=2^8*5	G-orbits_tested=1022	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1022}	violations=0
+p6	index=2560=2^9*5	G-orbits_tested=2046	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2046}	violations=0
+p6	index=7=2^0*7	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p6	index=14=2^1*7	G-orbits_tested=8	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 6, 2: 2}	violations=0
+p6	index=28=2^2*7	G-orbits_tested=20	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 18, 2: 2}	violations=0
+p6	index=56=2^3*7	G-orbits_tested=40	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 38, 2: 2}	violations=0
+p6	index=112=2^4*7	G-orbits_tested=84	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 82, 2: 2}	violations=0
+p6	index=224=2^5*7	G-orbits_tested=168	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 166, 2: 2}	violations=0
+p6	index=448=2^6*7	G-orbits_tested=340	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 338, 2: 2}	violations=0
+p6	index=896=2^7*7	G-orbits_tested=680	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 678, 2: 2}	violations=0
+p6	index=1792=2^8*7	G-orbits_tested=1364	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 1362, 2: 2}	violations=0
+p6	index=3584=2^9*7	G-orbits_tested=2728	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 2726, 2: 2}	violations=0
+p6	index=9=2^0*9	G-orbits_tested=5	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 5}	violations=0
+p6	index=18=2^1*9	G-orbits_tested=13	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 12, 2: 1}	violations=0
+p6	index=36=2^2*9	G-orbits_tested=31	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 30, 2: 1}	violations=0
+p6	index=72=2^3*9	G-orbits_tested=65	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 64, 2: 1}	violations=0
+p6	index=144=2^4*9	G-orbits_tested=135	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 134, 2: 1}	violations=0
+p6	index=288=2^5*9	G-orbits_tested=273	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 272, 2: 1}	violations=0
+p6	index=576=2^6*9	G-orbits_tested=551	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 550, 2: 1}	violations=0
+p6	index=1152=2^7*9	G-orbits_tested=1105	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1104, 2: 1}	violations=0
+p6	index=2304=2^8*9	G-orbits_tested=2215	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2214, 2: 1}	violations=0
+p6	index=13=2^0*13	G-orbits_tested=6	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 6}	violations=0
+p6	index=26=2^1*13	G-orbits_tested=14	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 12, 2: 2}	violations=0
+p6	index=52=2^2*13	G-orbits_tested=34	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 32, 2: 2}	violations=0
+p6	index=104=2^3*13	G-orbits_tested=70	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 68, 2: 2}	violations=0
+p6	index=208=2^4*13	G-orbits_tested=146	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 144, 2: 2}	violations=0
+p6	index=416=2^5*13	G-orbits_tested=294	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 292, 2: 2}	violations=0
+p6	index=832=2^6*13	G-orbits_tested=594	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 592, 2: 2}	violations=0
+p6	index=1664=2^7*13	G-orbits_tested=1190	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 1188, 2: 2}	violations=0
+p6	index=3328=2^8*13	G-orbits_tested=2386	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 2384, 2: 2}	violations=0
+p6	index=21=2^0*21	G-orbits_tested=12	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 12}	violations=0
+p6	index=42=2^1*21	G-orbits_tested=32	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 30, 2: 2}	violations=0
+p6	index=84=2^2*21	G-orbits_tested=76	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 74, 2: 2}	violations=0
+p6	index=168=2^3*21	G-orbits_tested=160	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 158, 2: 2}	violations=0
+p6	index=336=2^4*21	G-orbits_tested=332	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 330, 2: 2}	violations=0
+p6	index=672=2^5*21	G-orbits_tested=672	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 670, 2: 2}	violations=0
+p6	index=1344=2^6*21	G-orbits_tested=1356	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 1354, 2: 2}	violations=0
+p6	index=2688=2^7*21	G-orbits_tested=2720	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 2718, 2: 2}	violations=0
+p6	index=49=2^0*49	G-orbits_tested=21	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 21}	violations=0
+p6	index=98=2^1*49	G-orbits_tested=57	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 54, 2: 3}	violations=0
+p6	index=196=2^2*49	G-orbits_tested=135	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 132, 2: 3}	violations=0
+p6	index=392=2^3*49	G-orbits_tested=285	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 282, 2: 3}	violations=0
+p6	index=784=2^4*49	G-orbits_tested=591	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 588, 2: 3}	violations=0
+p6	index=1568=2^5*49	G-orbits_tested=1197	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 1194, 2: 3}	violations=0
+p6	index=3136=2^6*49	G-orbits_tested=2415	with_partner=3	predicted_family=3	class_orbit_count_hist={1: 2412, 2: 3}	violations=0
+p6mm	index=1=2^0*1	G-orbits_tested=1	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1}	violations=0
+p6mm	index=2=2^1*1	G-orbits_tested=1	with_partner=1	predicted_family=1	class_orbit_count_hist={2: 1}	violations=0
+p6mm	index=4=2^2*1	G-orbits_tested=3	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2, 2: 1}	violations=0
+p6mm	index=8=2^3*1	G-orbits_tested=5	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 4, 2: 1}	violations=0
+p6mm	index=16=2^4*1	G-orbits_tested=9	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 8, 2: 1}	violations=0
+p6mm	index=32=2^5*1	G-orbits_tested=15	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 14, 2: 1}	violations=0
+p6mm	index=64=2^6*1	G-orbits_tested=27	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 26, 2: 1}	violations=0
+p6mm	index=128=2^7*1	G-orbits_tested=49	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 48, 2: 1}	violations=0
+p6mm	index=256=2^8*1	G-orbits_tested=93	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 92, 2: 1}	violations=0
+p6mm	index=512=2^9*1	G-orbits_tested=179	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 178, 2: 1}	violations=0
+p6mm	index=1024=2^10*1	G-orbits_tested=351	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 350, 2: 1}	violations=0
+p6mm	index=2048=2^11*1	G-orbits_tested=693	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 692, 2: 1}	violations=0
+p6mm	index=4096=2^12*1	G-orbits_tested=1377	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1376, 2: 1}	violations=0
+p6mm	index=3=2^0*3	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p6mm	index=6=2^1*3	G-orbits_tested=3	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 2, 2: 1}	violations=0
+p6mm	index=12=2^2*3	G-orbits_tested=8	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 7, 2: 1}	violations=0
+p6mm	index=24=2^3*3	G-orbits_tested=15	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 14, 2: 1}	violations=0
+p6mm	index=48=2^4*3	G-orbits_tested=28	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 27, 2: 1}	violations=0
+p6mm	index=96=2^5*3	G-orbits_tested=51	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 50, 2: 1}	violations=0
+p6mm	index=192=2^6*3	G-orbits_tested=96	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 95, 2: 1}	violations=0
+p6mm	index=384=2^7*3	G-orbits_tested=183	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 182, 2: 1}	violations=0
+p6mm	index=768=2^8*3	G-orbits_tested=356	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 355, 2: 1}	violations=0
+p6mm	index=1536=2^9*3	G-orbits_tested=699	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 698, 2: 1}	violations=0
+p6mm	index=3072=2^10*3	G-orbits_tested=1384	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1383, 2: 1}	violations=0
+p6mm	index=5=2^0*5	G-orbits_tested=2	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 2}	violations=0
+p6mm	index=10=2^1*5	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p6mm	index=20=2^2*5	G-orbits_tested=10	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 10}	violations=0
+p6mm	index=40=2^3*5	G-orbits_tested=20	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 20}	violations=0
+p6mm	index=80=2^4*5	G-orbits_tested=38	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 38}	violations=0
+p6mm	index=160=2^5*5	G-orbits_tested=72	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 72}	violations=0
+p6mm	index=320=2^6*5	G-orbits_tested=138	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 138}	violations=0
+p6mm	index=640=2^7*5	G-orbits_tested=268	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 268}	violations=0
+p6mm	index=1280=2^8*5	G-orbits_tested=526	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 526}	violations=0
+p6mm	index=2560=2^9*5	G-orbits_tested=1040	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 1040}	violations=0
+p6mm	index=7=2^0*7	G-orbits_tested=3	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 3}	violations=0
+p6mm	index=14=2^1*7	G-orbits_tested=5	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 4, 2: 1}	violations=0
+p6mm	index=28=2^2*7	G-orbits_tested=13	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 12, 2: 1}	violations=0
+p6mm	index=56=2^3*7	G-orbits_tested=25	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 24, 2: 1}	violations=0
+p6mm	index=112=2^4*7	G-orbits_tested=49	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 48, 2: 1}	violations=0
+p6mm	index=224=2^5*7	G-orbits_tested=93	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 92, 2: 1}	violations=0
+p6mm	index=448=2^6*7	G-orbits_tested=181	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 180, 2: 1}	violations=0
+p6mm	index=896=2^7*7	G-orbits_tested=353	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 352, 2: 1}	violations=0
+p6mm	index=1792=2^8*7	G-orbits_tested=697	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 696, 2: 1}	violations=0
+p6mm	index=3584=2^9*7	G-orbits_tested=1381	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1380, 2: 1}	violations=0
+p6mm	index=9=2^0*9	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p6mm	index=18=2^1*9	G-orbits_tested=8	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 7, 2: 1}	violations=0
+p6mm	index=36=2^2*9	G-orbits_tested=20	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 19, 2: 1}	violations=0
+p6mm	index=72=2^3*9	G-orbits_tested=40	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 39, 2: 1}	violations=0
+p6mm	index=144=2^4*9	G-orbits_tested=78	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 77, 2: 1}	violations=0
+p6mm	index=288=2^5*9	G-orbits_tested=150	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 149, 2: 1}	violations=0
+p6mm	index=576=2^6*9	G-orbits_tested=292	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 291, 2: 1}	violations=0
+p6mm	index=1152=2^7*9	G-orbits_tested=572	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 571, 2: 1}	violations=0
+p6mm	index=2304=2^8*9	G-orbits_tested=1130	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1129, 2: 1}	violations=0
+p6mm	index=13=2^0*13	G-orbits_tested=4	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 4}	violations=0
+p6mm	index=26=2^1*13	G-orbits_tested=8	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 7, 2: 1}	violations=0
+p6mm	index=52=2^2*13	G-orbits_tested=20	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 19, 2: 1}	violations=0
+p6mm	index=104=2^3*13	G-orbits_tested=40	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 39, 2: 1}	violations=0
+p6mm	index=208=2^4*13	G-orbits_tested=80	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 79, 2: 1}	violations=0
+p6mm	index=416=2^5*13	G-orbits_tested=156	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 155, 2: 1}	violations=0
+p6mm	index=832=2^6*13	G-orbits_tested=308	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 307, 2: 1}	violations=0
+p6mm	index=1664=2^7*13	G-orbits_tested=608	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 607, 2: 1}	violations=0
+p6mm	index=3328=2^8*13	G-orbits_tested=1208	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1207, 2: 1}	violations=0
+p6mm	index=21=2^0*21	G-orbits_tested=8	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 8}	violations=0
+p6mm	index=42=2^1*21	G-orbits_tested=18	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 17, 2: 1}	violations=0
+p6mm	index=84=2^2*21	G-orbits_tested=44	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 43, 2: 1}	violations=0
+p6mm	index=168=2^3*21	G-orbits_tested=90	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 89, 2: 1}	violations=0
+p6mm	index=336=2^4*21	G-orbits_tested=180	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 179, 2: 1}	violations=0
+p6mm	index=672=2^5*21	G-orbits_tested=354	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 353, 2: 1}	violations=0
+p6mm	index=1344=2^6*21	G-orbits_tested=700	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 699, 2: 1}	violations=0
+p6mm	index=2688=2^7*21	G-orbits_tested=1386	with_partner=1	predicted_family=1	class_orbit_count_hist={1: 1385, 2: 1}	violations=0
+p6mm	index=49=2^0*49	G-orbits_tested=12	with_partner=0	predicted_family=0	class_orbit_count_hist={1: 12}	violations=0
+p6mm	index=98=2^1*49	G-orbits_tested=30	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 28, 2: 2}	violations=0
+p6mm	index=196=2^2*49	G-orbits_tested=72	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 70, 2: 2}	violations=0
+p6mm	index=392=2^3*49	G-orbits_tested=150	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 148, 2: 2}	violations=0
+p6mm	index=784=2^4*49	G-orbits_tested=306	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 304, 2: 2}	violations=0
+p6mm	index=1568=2^5*49	G-orbits_tested=612	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 610, 2: 2}	violations=0
+p6mm	index=3136=2^6*49	G-orbits_tested=1224	with_partner=2	predicted_family=2	class_orbit_count_hist={1: 1222, 2: 2}	violations=0

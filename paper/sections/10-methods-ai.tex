@@ -1,0 +1,19 @@
+\section{Use of AI tools}\label{sec:ai}
+
+This work grew out of an earlier manual analysis of coset patterns in my LEED software
+(October~2026). From there, I used Anthropic's Claude models (Opus~5.5, Sonnet~5.5 and Fable~5.2,
+via Claude Code) throughout the project. They searched the literature, explored the classification,
+wrote the enumeration scripts and Lean proofs, and helped draft and revise the manuscript. I set the
+problem, assumptions and scope, while relying on the models for much of the coding, formalization,
+drafting and review.
+
+Because language models make mistakes, none of the mathematical claims rely on model output or
+model agreement. Every main theorem rests on its machine-checked Lean~4 proof
+(Section~\ref{sec:formal}), and every numerical count comes from deterministic scripts in the
+accompanying repository. The written proofs in Sections~\ref{sec:mimic} and~\ref{sec:proof} and
+Remark~\ref{rem:short} are exposition alongside the Lean development. The few connecting steps
+without a Lean counterpart (listed in Section~\ref{sec:formal}, including Remark~\ref{rem:extinct},
+the transfer after Theorem~\ref{conj:A} and the rule in Section~\ref{sec:discussion}) stand as
+written arguments. All cited references with standard identifiers were checked against bibliographic
+databases, and the three without identifiers are listed in Appendix~\ref{app:repro}. All quoted
+passages were checked against their sources.

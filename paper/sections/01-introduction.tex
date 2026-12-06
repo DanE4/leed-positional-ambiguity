@@ -1,0 +1,59 @@
+\section{Introduction}\label{sec:intro}
+
+The first step in reading a low-energy electron diffraction (LEED) pattern of a commensurate
+overlayer is geometric. The fractional-order spots fix a superstructure matrix, and the
+superstructure is named after it. This step tacitly assumes that spot positions determine the
+superlattice. On a real surface the pattern is the superposition of the patterns of all
+symmetry-equivalent domains, and the superposition can coincide with the pattern of a different
+superlattice. A LEED textbook gives the standard example \cite{MoritzVanHove2022}. On a hexagonal
+substrate, three rotational domains of a $(2\times1)$ overlayer (in the notation of
+\citeasnoun{Wood1964}) give exactly the spot positions of a single $p(2\times2)$ overlayer
+(Fig.~\ref{fig:anchor}). The two descriptions differ in the number of atoms per cell and in the
+surface symmetry. Spot positions cannot separate them. Separating them requires other information,
+such as intensities, spot profiles, or a beam smaller than one domain.
+
+Sobrero showed in his thesis that this coincidence is not an isolated accident
+\cite{Sobrero2002}. On a hexagonal substrate, the pattern of an overlayer with the rotational
+symmetry of the substrate is reproduced by three domains of an overlayer with twice its
+reciprocal-cell area. This holds provided the second overlayer is commensurate with the substrate, a condition his text
+does not state (Section~\ref{sec:known}).
+He also excluded ambiguity in a number of symmetric cases, and stated four cases with low-symmetry
+overlayers that his methods could not decide. An automatic indexing method for two-dimensional patterns
+reports ambiguous solutions and resolves them with external constraints \cite{Simbrunner2021}.
+A thesis that fits LEED patterns notes that the spots of rotational domains can fall on top of each other
+\cite{Sojka2018}. Pattern-simulation software overlays the symmetry-related domains and leaves
+the comparison to the user \cite{Hermann2022}. We have not found a classification of the coincidences themselves.
+
+This paper treats the question as one about sublattices. A superlattice is a subgroup of finite
+index in the substrate lattice, its spot positions are the dual lattice, and a domain is the image
+under a point-group operation. Two superlattices that are not related by the point group are
+indistinguishable by spot positions exactly when the unions of the dual lattices of their domains
+are equal. The algebraic core is a covering property of finite abelian groups: a finite group
+is a union of proper subgroups if and only if it is not cyclic \cite{Cohn1994}. This gives only a
+dichotomy. The work of the converse lies in an analysis of minimal vectors and a step modulo~4
+(Section~\ref{sec:proof}).
+
+Our main results concern exact spot positions with every domain present (Section~\ref{sec:setting}). Intensities, finite resolution and measured patterns are not
+treated, and the paper makes no claim about what can be identified from real data.
+
+Theorem~\ref{thm:main} classifies the coincidences for every finite point group and every index.
+Two superlattices that are not related by the point group $G$ have the same overlay if and only
+if $G$ contains a threefold rotation $\rho$ and one of them is a domain of a doubled lattice $2L$ %
+and the other a domain of a sublattice of index two in $L$, with $L$ invariant under $\rho$. That these pairs
+coincide is known. Sobrero proved it for lattices, and the mechanism appears in abstract form in
+the work of Jehne on Kronecker classes (Section~\ref{sec:known}). What is added is the converse,
+that there are no other pairs. To our knowledge this is the first complete classification.
+Three consequences are drawn. No coincidence exists without a threefold rotation
+(Corollary~\ref{thm:noC3}). This statement is elementary (Remark~\ref{rem:short}). The index of
+$L$, the two orbits of an overlay class and their sizes, one domain against three or two
+against six, are determined (Theorem~\ref{conj:A}). The two types are Sobrero's. He showed
+that no other occurs when one of the two overlayers has at most two domains, and the theorem removes
+that restriction. The four cases that Sobrero left open contain no coincidence when his domain count is read as
+the number of lattice orientations (Theorem~\ref{cor:sobrero}). Two superlattices not related by $G$, with at least three domains each, never coincide.
+
+Every statement called a theorem in this paper is proved in the Lean~4 proof assistant (Section~\ref{sec:formal}), apart from the short written clauses listed there.
+Conventional proofs or sketches are given alongside. Exhaustive enumerations
+by independent programs (Section~\ref{sec:computations}) agree with the theorems within their
+bounds. They also probe the assumptions, which the theorems do not. The $p(2\times2)$ coincidence itself is textbook knowledge.
+
+

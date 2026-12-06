@@ -1,0 +1,19 @@
+{
+  "exact_mimics_counts_csv_sha256": "fdf9a65aa1ef29dc652240f854bd90b33b021abbc2f116be66fcf2b0ade534e3",
+  "gap": "4.16.1 (conda-forge gap-defaults)",
+  "outputs_sha256": {
+    "comparison.tsv": "aa6bbf1e16d69d719f77cbe59424874d9d8da966e0c89016e1f88b8ff18a5468",
+    "flint_N100.tsv": "142f1e8d782fcabf7ded99aaead1f12dc02214ae6e4ccf99614e1f77f2ab773d",
+    "flint_N200.tsv": "7bf5ca3c3e8c9a7a46af14d816f421d1f7ba27f6f4666955ba1211e758f880f1",
+    "flint_N49.tsv": "8a26287f9fcbca0f86f7e38c04ee9aee57c2ae3f224c6ade28149c74ee8c2647",
+    "gap_N49.tsv": "8a26287f9fcbca0f86f7e38c04ee9aee57c2ae3f224c6ade28149c74ee8c2647",
+    "sobrero_cases.tsv": "783a1388525a7895a668b5dcc57076e946ae41248a3ca99d0755d4dcb140ae56"
+  },
+  "python_flint": "0.9.0",
+  "scripts_sha256": {
+    "flint_mimics.py": "8c0036811b1290752c3adf13db2c76ec81caee551ca8722de8d3223fe824db92",
+    "gap_mimics.g": "043e6d8e72424f70ff079931cfc42d6ca3d2dc3e8b329ded1ce0122f7890d96d",
+    "run.py": "b2a49daf38625f072a514e66ff59b76f2abce89cefef0aae31c319c59063150f",
+    "sobrero_cases.py": "ee14108d1848ce514c52af9beac101a888637511eeb5785382832f2dc7fde020"
+  }
+}

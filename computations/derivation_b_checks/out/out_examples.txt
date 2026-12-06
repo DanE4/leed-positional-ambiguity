@@ -1,0 +1,24 @@
+HNF (a,b,d) = lattice <(a,0),(b,d)> in substrate basis (columns). Hex basis: a1,a2 at 120 deg; C3= ((0, -1), (1, -1)) mirror SW= ((0, 1), (1, 0))
+-- n=1, L=Lambda: S=2Lambda=(2x2), S'=<a1,2a2>=(1x2)
+G=6mm S(HNF a,b,d)=(2, 0, 2) idx 4 orbit#=1 ; S'=(1, 0, 2) idx 2 orbit#=3 ; |O(S)|=4 |O(S')|=4 equal=True equivalent=False
+G=6 S(HNF a,b,d)=(2, 0, 2) idx 4 orbit#=1 ; S'=(1, 0, 2) idx 2 orbit#=3 ; |O(S)|=4 |O(S')|=4 equal=True equivalent=False
+G=3m1 S(HNF a,b,d)=(2, 0, 2) idx 4 orbit#=1 ; S'=(1, 0, 2) idx 2 orbit#=3 ; |O(S)|=4 |O(S')|=4 equal=True equivalent=False
+G=3 S(HNF a,b,d)=(2, 0, 2) idx 4 orbit#=1 ; S'=(1, 0, 2) idx 2 orbit#=3 ; |O(S)|=4 |O(S')|=4 equal=True equivalent=False
+-- same pair for non-C3 groups (expect not equal):
+G=2mm_c S(HNF a,b,d)=(2, 0, 2) idx 4 orbit#=1 ; S'=(1, 0, 2) idx 2 orbit#=2 ; |O(S)|=4 |O(S')|=3 equal=False equivalent=False
+G=m_c S(HNF a,b,d)=(2, 0, 2) idx 4 orbit#=1 ; S'=(1, 0, 2) idx 2 orbit#=2 ; |O(S)|=4 |O(S')|=3 equal=False equivalent=False
+G=1 S(HNF a,b,d)=(2, 0, 2) idx 4 orbit#=1 ; S'=(1, 0, 2) idx 2 orbit#=1 ; |O(S)|=4 |O(S')|=2 equal=False equivalent=False
+G=2 S(HNF a,b,d)=(2, 0, 2) idx 4 orbit#=1 ; S'=(1, 0, 2) idx 2 orbit#=1 ; |O(S)|=4 |O(S')|=2 equal=False equivalent=False
+-- invariant sublattices of index 7, 3, 4 (hex, C3)
+3 all 4 C3-invariant: [(3, 2, 1)]
+4 all 7 C3-invariant: [(2, 0, 2)]
+7 all 8 C3-invariant: [(7, 3, 1), (7, 5, 1)]
+n=7 chirality: mirror SW maps (7, 3, 1) -> (7, 5, 1) (other invariant L: (7, 5, 1) )
+G=6mm S(HNF a,b,d)=(14, 6, 2) idx 28 orbit#=2 ; S'=(7, 6, 2) idx 14 orbit#=6 ; |O(S)|=52 |O(S')|=52 equal=True equivalent=False
+G=3m1 S(HNF a,b,d)=(14, 6, 2) idx 28 orbit#=2 ; S'=(7, 6, 2) idx 14 orbit#=6 ; |O(S)|=52 |O(S')|=52 equal=True equivalent=False
+G=6 S(HNF a,b,d)=(14, 6, 2) idx 28 orbit#=1 ; S'=(7, 6, 2) idx 14 orbit#=3 ; |O(S)|=28 |O(S')|=28 equal=True equivalent=False
+G=3 S(HNF a,b,d)=(14, 6, 2) idx 28 orbit#=1 ; S'=(7, 6, 2) idx 14 orbit#=3 ; |O(S)|=28 |O(S')|=28 equal=True equivalent=False
+G=6mm S(HNF a,b,d)=(14, 10, 2) idx 28 orbit#=2 ; S'=(7, 3, 2) idx 14 orbit#=6 ; |O(S)|=52 |O(S')|=52 equal=True equivalent=False
+G=3m1 S(HNF a,b,d)=(14, 10, 2) idx 28 orbit#=2 ; S'=(7, 3, 2) idx 14 orbit#=6 ; |O(S)|=52 |O(S')|=52 equal=True equivalent=False
+G=6 S(HNF a,b,d)=(14, 10, 2) idx 28 orbit#=1 ; S'=(7, 3, 2) idx 14 orbit#=3 ; |O(S)|=28 |O(S')|=28 equal=True equivalent=False
+G=3 S(HNF a,b,d)=(14, 10, 2) idx 28 orbit#=1 ; S'=(7, 3, 2) idx 14 orbit#=3 ; |O(S)|=28 |O(S')|=28 equal=True equivalent=False

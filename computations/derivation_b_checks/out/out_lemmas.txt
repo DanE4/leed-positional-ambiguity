@@ -1,0 +1,34 @@
+== (L1) transitivity of the dual point-group action on the p+1 lines of P[p] ==
+1      |G|= 1 transitive for p: []
+2      |G|= 2 transitive for p: []
+m_p    |G|= 2 transitive for p: []
+m_c    |G|= 2 transitive for p: []
+2mm_p  |G|= 4 transitive for p: []
+2mm_c  |G|= 4 transitive for p: []
+3      |G|= 3 transitive for p: [2]
+3m1    |G|= 6 transitive for p: [2]
+31m    |G|= 6 transitive for p: [2]
+4      |G|= 4 transitive for p: []
+4mm    |G|= 8 transitive for p: []
+6      |G|= 6 transitive for p: [2]
+6mm    |G|=12 transitive for p: [2]
+
+#cyclic subgroups of order 4 in (Z/4)^2 = 6
+
+== (L2) every mirror (det -1, order 2) fixes some cyclic subgroup of order 4, and Lemma M (c=2) ==
+3m1: #mirrors in dual group=3, each fixes some order-4 cyclic subgroup: True; Lemma M(c=2) holds: True; orbit sizes on the 6 cyclic order-4 subgroups: [3, 3]
+31m: #mirrors in dual group=3, each fixes some order-4 cyclic subgroup: True; Lemma M(c=2) holds: True; orbit sizes on the 6 cyclic order-4 subgroups: [3, 3]
+6mm: #mirrors in dual group=6, each fixes some order-4 cyclic subgroup: True; Lemma M(c=2) holds: True; orbit sizes on the 6 cyclic order-4 subgroups: [3, 3]
+
+== (L3) C3-invariant sublattices of the hexagonal lattice: count vs #ideals of norm n ==
+n=  1: sublattices=  1, C3-invariant=1, sum_(d|n) chi(d)=1, n Loeschian=True
+n=  3: sublattices=  4, C3-invariant=1, sum_(d|n) chi(d)=1, n Loeschian=True
+n=  4: sublattices=  7, C3-invariant=1, sum_(d|n) chi(d)=1, n Loeschian=True
+n=  7: sublattices=  8, C3-invariant=2, sum_(d|n) chi(d)=2, n Loeschian=True
+n=  9: sublattices= 13, C3-invariant=1, sum_(d|n) chi(d)=1, n Loeschian=True
+n= 12: sublattices= 28, C3-invariant=1, sum_(d|n) chi(d)=1, n Loeschian=True
+n= 13: sublattices= 14, C3-invariant=2, sum_(d|n) chi(d)=2, n Loeschian=True
+n= 21: sublattices= 32, C3-invariant=2, sum_(d|n) chi(d)=2, n Loeschian=True
+n= 25: sublattices= 31, C3-invariant=1, sum_(d|n) chi(d)=1, n Loeschian=True
+n= 49: sublattices= 57, C3-invariant=3, sum_(d|n) chi(d)=3, n Loeschian=True
+mismatches (n<=60): 0

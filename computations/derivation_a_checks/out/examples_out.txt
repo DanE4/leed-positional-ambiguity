@@ -1,0 +1,21 @@
+n=1  2L=(2x2) vs (1x2)               G=3        |2L|=4 doms=1  |S'|=2 doms=3  equal_overlay=True
+n=1  2L=(2x2) vs (1x2)               G=6        |2L|=4 doms=1  |S'|=2 doms=3  equal_overlay=True
+n=1  2L=(2x2) vs (1x2)               G=3m1      |2L|=4 doms=1  |S'|=2 doms=3  equal_overlay=True
+n=1  2L=(2x2) vs (1x2)               G=31m      |2L|=4 doms=1  |S'|=2 doms=3  equal_overlay=True
+n=1  2L=(2x2) vs (1x2)               G=6mm      |2L|=4 doms=1  |S'|=2 doms=3  equal_overlay=True
+n=1  2L=(2x2) vs (1x2)               G=4mm      |2L|=4 doms=1  |S'|=2 doms=2  equal_overlay=False
+n=1  2L=(2x2) vs (1x2)               G=2mm(hex) |2L|=4 doms=1  |S'|=2 doms=1  equal_overlay=False
+n=3  2L vs (1x2) on sqrt3            G=3        |2L|=12 doms=1  |S'|=6 doms=3  equal_overlay=True
+n=3  2L vs (1x2) on sqrt3            G=6        |2L|=12 doms=1  |S'|=6 doms=3  equal_overlay=True
+n=3  2L vs (1x2) on sqrt3            G=3m1      |2L|=12 doms=1  |S'|=6 doms=3  equal_overlay=True
+n=3  2L vs (1x2) on sqrt3            G=31m      |2L|=12 doms=1  |S'|=6 doms=3  equal_overlay=True
+n=3  2L vs (1x2) on sqrt3            G=6mm      |2L|=12 doms=1  |S'|=6 doms=3  equal_overlay=True
+n=3  2L vs (1x2) on sqrt3            G=4mm      |2L|=12 doms=2  |S'|=6 doms=4  equal_overlay=False
+n=3  2L vs (1x2) on sqrt3            G=2mm(hex) |2L|=12 doms=1  |S'|=6 doms=2  equal_overlay=False
+n=7  2L vs (1x2) on sqrt7 (chiral)   G=3        |2L|=28 doms=1  |S'|=14 doms=3  equal_overlay=True
+n=7  2L vs (1x2) on sqrt7 (chiral)   G=6        |2L|=28 doms=1  |S'|=14 doms=3  equal_overlay=True
+n=7  2L vs (1x2) on sqrt7 (chiral)   G=3m1      |2L|=28 doms=2  |S'|=14 doms=6  equal_overlay=True
+n=7  2L vs (1x2) on sqrt7 (chiral)   G=31m      |2L|=28 doms=2  |S'|=14 doms=6  equal_overlay=True
+n=7  2L vs (1x2) on sqrt7 (chiral)   G=6mm      |2L|=28 doms=2  |S'|=14 doms=6  equal_overlay=True
+n=7  2L vs (1x2) on sqrt7 (chiral)   G=4mm      |2L|=28 doms=4  |S'|=14 doms=4  equal_overlay=False
+n=7  2L vs (1x2) on sqrt7 (chiral)   G=2mm(hex) |2L|=28 doms=2  |S'|=14 doms=2  equal_overlay=False

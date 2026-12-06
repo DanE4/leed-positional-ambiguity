@@ -1,0 +1,33 @@
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\definecolor{draftred}{rgb}{0.7,0.1,0.1}
+\definecolor{statusgray}{gray}{0.35}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{remark}{Remark}
+
+\newcommand{\status}[1]{}
+\newcommand{\internal}[1]{}
+\newcommand{\pending}[1]{\textcolor{draftred}{\textsf{[PENDING: #1]}}}
+\newcommand{\notfinal}[1]{\textcolor{draftred}{\textsf{[NOT FINAL: #1]}}}
+
+\makeatletter
+\renewenvironment{acknowledgements}{%
+  \bigskip
+  {\bfseries\Large Acknowledgements}\vspace{-.5em}\vspace{0pt}\nobreak
+  \list{}{%
+    \setlength{\leftmargin}{0cm}%
+    \setlength{\rightmargin}{\leftmargin}%
+    \@beginparpenalty\@M
+  }%
+  \item\relax
+}{\endlist\medskip}
+\makeatother

@@ -1,0 +1,16 @@
+{
+  "command": "uv run python computations/exact_mimics/exact_mimics.py",
+  "kinematic_py_sha256": "c89f58a994a0752481966d1f6040dcd8facb09165cc6676b43d1a8fb1076a473",
+  "numpy": "2.5.5",
+  "outputs_sha256": {
+    "SUMMARY.md": "92eb7981d432304ad517643c75d114fe358a146d74c0a4f790f1df6a6b864dee",
+    "counts.csv": "fdf9a65aa1ef29dc652240f854bd90b33b021abbc2f116be66fcf2b0ade534e3",
+    "single_structure_mimics.csv": "5565633e30cd4b2ec250c79d83ccd2cb0389a23a05d86c1ba5a66663c2aa0562",
+    "two_phase_mimics.csv": "97cdb99a0b4a84eedb167f375edfbeb2dfdd4e8cc43ec8d9a2bfad875b7523e2"
+  },
+  "python": "3.12.0",
+  "run_seconds": 4.42,
+  "script_sha256": "2c51334e47a4abcb275847569c124088abc8161162c7d00ea1f77c6d3cc025ff",
+  "seed": null,
+  "sublattices_index_le49": 1987
+}

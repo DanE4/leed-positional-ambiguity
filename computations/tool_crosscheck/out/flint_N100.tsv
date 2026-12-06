@@ -1,0 +1,9 @@
+# sublattices index<=100: 8299
+lattice	group	order	orbits	classes
+hexagonal	3	3	2807	15
+hexagonal	6	6	2807	15
+hexagonal	6mm[0,30,60,90,120,150]	12	1628	11
+hexagonal	31m[0,60,120]	6	1628	11
+square	4	4	4189	0
+square	4mm[0,45,90,135]	8	2379	0
+square	m[0]	2	4494	0

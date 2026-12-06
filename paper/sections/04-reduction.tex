@@ -1,0 +1,55 @@
+\section{Finite aperture and the covering lemma}\label{sec:reduction}
+
+An instrument records only the spots with $\lvert\mathbf q\rvert$ below an aperture radius,
+which grows with the electron wave number $k$. For exact positions this restriction loses no
+information once the aperture exceeds the covering radius of the substrate reciprocal lattice.
+
+\begin{theorem}\label{thm:H0}
+Let $\Lam'$ be a subgroup of a seminormed abelian group $E$, and let $r\ge0$ be such that every
+$x\in E$ lies within $r$ of $\Lam'$. If $P,Q\subseteq E$ are invariant under translation by
+$\Lam'$, then for every $R\ge r$
+\[
+  P\cap\bar B(0,R)=Q\cap\bar B(0,R)\iff P=Q .
+\]
+The square lattice with spacing $b$ has covering radius at most $b/\sqrt2$, and the hexagonal
+lattice with spacing $b$ at most $b/\sqrt3$.
+\end{theorem}
+\status{Hzero}
+
+\begin{proof}[Sketch]
+If $x\in P$, choose $\lambda\in\Lam'$ with $\lVert x-\lambda\rVert\le r\le R$. Then
+$x-\lambda\in P\cap\bar B(0,R)=Q\cap\bar B(0,R)$, so $x\in Q$. The bounds on the covering radii
+are elementary. Only the upper bounds are stated and machine-checked, and they are the circumradii
+of the square and of the lattice triangle. The machine-checked proof is listed in Section~\ref{sec:formal}.
+\end{proof}
+The same argument gives the statement for a closed ball about any centre $c$: choose $\lambda$
+with $\lVert x-c-\lambda\rVert\le r$. This version is a written step and not part of the Lean
+theorem. It also covers an aperture with a hole, such as the shadow of the electron gun, as long
+as the aperture contains a closed ball of radius $r$.
+
+The Cartesian images of two overlays are periodic under $A^{*}\Z^2$.
+For them, Theorem~\ref{thm:H0} shows that two exact patterns agree inside an aperture of radius at least
+$\lvert\mathbf b_1\rvert/\sqrt2$ (square substrate) or $\lvert\mathbf b_1\rvert/\sqrt3$ (hexagonal
+substrate) if and only if they agree everywhere. With exact positions, energy and aperture
+therefore play no role in the classification. They matter as soon as positions carry
+uncertainty, which this paper does not treat.
+
+The covering property in the form used below holds for any group. Both directions are recorded
+by \citeasnoun{Cohn1994}.
+
+\begin{theorem}\label{thm:H1}
+Let $C$ be a cyclic subgroup of a group $A$, and let $\mathcal F$ be a family of subgroups of $A$
+whose union is $C$. Then $C\in\mathcal F$. Conversely, every non-cyclic group is the union of
+its proper subgroups.
+\end{theorem}
+\status{Hone}
+
+A pattern consisting of the spots of a single superlattice $S$ with $\Lam/S$ cyclic therefore
+cannot be reproduced by the domains of any other superlattice. If
+$\bigcup_g H(gS')=H(S)$ in $\T$, then $H(gS')=H(S)$ for some $g$, hence $gS'=S$. This covers,
+for example, single-domain $c(2\times2)$, $(2\times1)$ and $(\sqrt3\times\sqrt3)R30^\circ$
+patterns. It says nothing about multi-domain overlays, whose union need not be a cyclic group.
+This consequence is itself machine-checked, for an arbitrary family of superlattices in place of
+the domains (Section~\ref{sec:formal}).
+
+

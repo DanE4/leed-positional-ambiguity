@@ -1,0 +1,36 @@
+p4mm substrate, S = p(2x1) (basis (2,0),(0,1)); glide {sigma=diag(1,-1) | lam=(1,0)}: lam+sigma*lam=(2,0) in S
+  line u=(0, 1): extinct t (mod 1) = []
+  line u=(1, -1): extinct t (mod 1) = []
+  line u=(1, 0): extinct t (mod 1) = ['1/2']
+  line u=(1, 1): extinct t (mod 1) = []
+  => beams (h/2, 0), h odd, are absent; the (h,0) h-even (substrate/integer) beams are present: textbook rule for a glide line
+     parallel to a1 with translation a1/2 (superstructure index h of (h 0) odd absent).  PASS (asserted)
+  pure mirror {sigma | 0}: no extinction.  PASS (asserted)
+  p4mm overlay of p(2x1) with that glide vs without: torus parts equal=True; line parts equal=False
+  -> the glide is visible in the 2-domain p4mm overlay (overlay differs from the no-glide one: True); (1/2,0) is not supplied by the 90-degree domain
+
+enumerated pattern classes: p6mm:949 (index<=64), p3m1:830 (index<=64), p31m:830 (index<=64), p3:173 (index<=24), p6:173 (index<=24), p4mm:246 (index<=24), p2mm:375 (index<=24)
+plain mimic classes (glides ignored): classes of S-orbits with equal torus overlay, >1 orbit
+  p6mm: index<=64: 8 classes, orbit counts [2]
+  p3m1: index<=64: 8 classes, orbit counts [2]
+  p31m: index<=64: 8 classes, orbit counts [2]
+  p3: index<=24: 3 classes, orbit counts [2]
+  p6: index<=24: 3 classes, orbit counts [2]
+  p4mm: index<=24: 0 classes, orbit counts []
+  p2mm: index<=24: 0 classes, orbit counts []
+  hunt table (independent code, exhaustive to 600) classes with all members index<=64: 8; mine: 8; equal=True
+  hunt table (independent code, exhaustive to 600) classes with all members index<=64: 8; mine: 8; equal=True
+  hunt table (independent code, exhaustive to 600) classes with all members index<=64: 8; mine: 8; equal=True
+  hunt table (independent code, exhaustive to 600) classes with all members index<=24: 3; mine: 3; equal=True
+  hunt table (independent code, exhaustive to 600) classes with all members index<=24: 3; mine: 3; equal=True
+  (p6mm classes with members <=200 in the hunt table: 21; expected 21 -> agrees)
+  no-glide-only restriction of my overlay = plain overlay by construction; the class counts above are that sanity check.
+
+brute-force window check [-2,2]^2 (p6mm, all pattern classes index<=12): 67 patterns, 65 distinct overlays, window partition == exact partition: True
+brute-force window check [-2,2]^2 (p3m1, all pattern classes index<=12): 53 patterns, 51 distinct overlays, window partition == exact partition: True
+brute-force window check [-2,2]^2 (p31m, all pattern classes index<=12): 53 patterns, 51 distinct overlays, window partition == exact partition: True
+brute-force window check [-2,2]^2 (p3, all pattern classes index<=12): 47 patterns, 45 distinct overlays, window partition == exact partition: True
+brute-force window check [-2,2]^2 (p6, all pattern classes index<=12): 47 patterns, 45 distinct overlays, window partition == exact partition: True
+brute-force window check [-2,2]^2 (p4mm, all pattern classes index<=12): 82 patterns, 72 distinct overlays, window partition == exact partition: True
+brute-force window check [-2,2]^2 (p2mm, all pattern classes index<=12): 116 patterns, 116 distinct overlays, window partition == exact partition: True
+
